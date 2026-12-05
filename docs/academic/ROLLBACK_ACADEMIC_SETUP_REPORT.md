@@ -74,3 +74,11 @@ Verificación posterior:
 - Proyecto independiente intacto en 18081/18200/15433.
 - RH-01/RH-02 y ramas UX de calendarios conservados.
 
+## Tercera pasada — proceso concurrente residual
+
+Se identificó un proceso Maven residual del intento académico previo (`cartera-application/cartera-unad-trl4/backend`) que recreaba worktrees, carpeta y el contenedor Compose `infra`/`cartera-unad-trl4-postgres`.
+
+Se terminaron esos procesos, se ejecutó `docker compose -p infra down -v`, se eliminaron worktrees/carpeta y se verificó que el prototipo independiente (`cartera-digital-unad` en 18081/18200/15433) permanece operativo. RH-01/RH-02 y ramas UX se conservaron.
+
+**Riesgo residual:** si otro agente o terminal vuelve a ejecutar scripts del intento embebido, el setup antiguo podría reaparecer. No debe usarse `cartera-application/cartera-unad-trl4` para la entrega académica.
+
