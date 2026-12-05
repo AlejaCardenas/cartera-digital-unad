@@ -1,0 +1,56 @@
+<div class="page-padding">
+  <header class="page-header">
+    <h1>Registrar abono</h1>
+    <p>Efectivo se aplica de inmediato; transferencia/Nequi quedan pendientes de aprobación.</p>
+  </header>
+
+  <ion-card>
+    <ion-card-header><ion-card-title>Datos del abono</ion-card-title></ion-card-header>
+    <ion-card-content>
+      <form [formGroup]="form" (ngSubmit)="submit()">
+        <ion-list lines="full">
+          <ion-item>
+            <ion-input label="Valor" labelPlacement="stacked" type="number" formControlName="valor"></ion-input>
+          </ion-item>
+          <ion-item>
+            <ion-select label="Medio de pago" labelPlacement="stacked" formControlName="medioPago">
+              <ion-select-option value="EFECTIVO">Efectivo (inmediato)</ion-select-option>
+              <ion-select-option value="TRANSFERENCIA">Transferencia (pendiente)</ion-select-option>
+              <ion-select-option value="NEQUI">Nequi (pendiente)</ion-select-option>
+            </ion-select>
+          </ion-item>
+          <ion-item>
+            <ion-input label="Fecha" labelPlacement="stacked" type="date" formControlName="fecha"></ion-input>
+          </ion-item>
+          <ion-item>
+            <ion-input
+              label="Referencia"
+              labelPlacement="stacked"
+              formControlName="referencia"
+              [disabled]="!esPendiente"
+            ></ion-input>
+          </ion-item>
+          <ion-item>
+            <ion-textarea label="Observación" labelPlacement="stacked" formControlName="observacion" autoGrow="true"></ion-textarea>
+          </ion-item>
+        </ion-list>
+
+        @if (esPendiente) {
+          <ion-note color="warning">Este abono quedará pendiente hasta aprobación del administrador.</ion-note>
+        }
+
+        @if (error()) {
+          <ion-text color="danger"><p>{{ error() }}</p></ion-text>
+        }
+
+        <ion-button expand="block" type="submit" [disabled]="loading()">
+          @if (loading()) {
+            <ion-spinner name="crescent"></ion-spinner>
+          } @else {
+            Guardar abono
+          }
+        </ion-button>
+      </form>
+    </ion-card-content>
+  </ion-card>
+</div>

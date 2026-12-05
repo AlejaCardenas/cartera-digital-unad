@@ -1,0 +1,56 @@
+<ion-app>
+  <ion-split-pane contentId="seller-content" when="lg">
+    <ion-menu contentId="seller-content" menuId="seller-menu" type="overlay">
+      <ion-header>
+        <ion-toolbar color="primary">
+          <ion-title>Cartera UNAD</ion-title>
+        </ion-toolbar>
+      </ion-header>
+      <ion-content class="menu-panel">
+        <p class="user-greeting">Hola, {{ user()?.nombre }}</p>
+        <ion-list lines="none">
+          <ion-item button detail="false" routerLink="/vendedor" routerLinkActive="active" (click)="cerrarMenu()">
+            <ion-icon name="home-outline" slot="start" aria-hidden="true"></ion-icon>
+            <ion-label>Inicio</ion-label>
+          </ion-item>
+          <ion-item
+            button
+            detail="false"
+            routerLink="/vendedor/clientes"
+            routerLinkActive="active"
+            (click)="cerrarMenu()"
+          >
+            <ion-icon name="people-outline" slot="start" aria-hidden="true"></ion-icon>
+            <ion-label>Clientes</ion-label>
+          </ion-item>
+          <ion-item
+            button
+            detail="false"
+            routerLink="/vendedor/ventas"
+            routerLinkActive="active"
+            (click)="cerrarMenu()"
+          >
+            <ion-icon name="cart-outline" slot="start" aria-hidden="true"></ion-icon>
+            <ion-label>Ventas</ion-label>
+          </ion-item>
+          <ion-item button detail="false" (click)="logout()">
+            <ion-icon name="log-out-outline" slot="start" aria-hidden="true"></ion-icon>
+            <ion-label>Cerrar sesión</ion-label>
+          </ion-item>
+        </ion-list>
+      </ion-content>
+    </ion-menu>
+
+    <div class="ion-page" id="seller-content">
+      <ion-header>
+        <ion-toolbar>
+          <ion-menu-button slot="start" menu="seller-menu" aria-label="Abrir menú"></ion-menu-button>
+          <ion-title>Área vendedor</ion-title>
+        </ion-toolbar>
+      </ion-header>
+      <ion-content class="page-content">
+        <router-outlet></router-outlet>
+      </ion-content>
+    </div>
+  </ion-split-pane>
+</ion-app>

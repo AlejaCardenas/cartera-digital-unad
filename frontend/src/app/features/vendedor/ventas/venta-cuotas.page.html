@@ -1,0 +1,35 @@
+<div class="page-padding">
+  <ion-button fill="clear" [routerLink]="['/vendedor/ventas', ventaId]">← Detalle de venta</ion-button>
+  <header class="page-header"><h1>Cuotas de la venta</h1></header>
+
+  @if (loading()) {
+    <div class="center"><ion-spinner></ion-spinner></div>
+  } @else if (error()) {
+    <ion-text color="danger">{{ error() }}</ion-text>
+  } @else if (cuotas().length === 0) {
+    <p class="empty">No hay cuotas registradas.</p>
+  } @else {
+    <table class="cuota-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Vencimiento</th>
+          <th>Valor</th>
+          <th>Saldo</th>
+          <th>Estado</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (q of cuotas(); track q.id) {
+          <tr>
+            <td>{{ q.numeroCuota }}</td>
+            <td>{{ formatDate(q.fechaVencimiento) }}</td>
+            <td>{{ formatCurrency(q.valor) }}</td>
+            <td>{{ formatCurrency(q.saldoPendiente) }}</td>
+            <td>{{ q.estado || '—' }}</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  }
+</div>

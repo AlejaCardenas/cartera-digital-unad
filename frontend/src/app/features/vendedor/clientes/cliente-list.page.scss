@@ -1,0 +1,28 @@
+.search-box {
+  margin-bottom: 1rem;
+  border-radius: 12px;
+  --background: var(--cdu-surface);
+}
+
+.card-list ion-card {
+  margin: 0 0 0.75rem;
+  cursor: pointer;
+}
+
+.row-between {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.empty {
+  color: var(--cdu-text-muted);
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}

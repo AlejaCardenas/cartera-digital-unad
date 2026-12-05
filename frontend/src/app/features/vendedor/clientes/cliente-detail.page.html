@@ -1,0 +1,26 @@
+<div class="page-padding">
+  <ion-button fill="clear" routerLink="/vendedor/clientes">← Volver al listado</ion-button>
+
+  @if (loading()) {
+    <div class="center"><ion-spinner></ion-spinner></div>
+  } @else if (error()) {
+    <ion-text color="danger">{{ error() }}</ion-text>
+  } @else if (cliente(); as c) {
+    <ion-card>
+      <ion-card-header>
+        <ion-card-title>{{ c.nombre }} {{ c.apellidos }}</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <dl class="detail-list">
+          <div><dt>Identificación</dt><dd>{{ c.identificacion }}</dd></div>
+          <div><dt>Teléfono</dt><dd>{{ c.telefono }}</dd></div>
+          <div><dt>Correo</dt><dd>{{ c.correo || '—' }}</dd></div>
+          <div><dt>Dirección</dt><dd>{{ c.direccion || '—' }}</dd></div>
+        </dl>
+        <ion-button [routerLink]="['/vendedor/ventas/nueva']" [queryParams]="{ clienteId: c.id }">
+          Crear venta para este cliente
+        </ion-button>
+      </ion-card-content>
+    </ion-card>
+  }
+</div>

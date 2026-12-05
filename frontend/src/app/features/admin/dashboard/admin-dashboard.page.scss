@@ -1,0 +1,15 @@
+.stat-value {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--cdu-primary);
+}
+
+.stat-value.warning {
+  color: var(--cdu-pending);
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}

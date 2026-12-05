@@ -1,0 +1,33 @@
+<div class="page-padding">
+  <header class="page-header row-between">
+    <div>
+      <h1>Ventas a crédito</h1>
+      <p>Consulte saldos y detalle de cada venta</p>
+    </div>
+    <ion-button routerLink="/vendedor/ventas/nueva">Nueva venta</ion-button>
+  </header>
+
+  @if (loading()) {
+    <div class="center"><ion-spinner></ion-spinner></div>
+  } @else if (error()) {
+    <ion-text color="danger">{{ error() }}</ion-text>
+  } @else if (ventas().length === 0) {
+    <p class="empty">Aún no hay ventas registradas.</p>
+  } @else {
+    @for (v of ventas(); track v.id) {
+      <ion-card button [routerLink]="['/vendedor/ventas', v.id]">
+        <ion-card-header>
+          <ion-card-title>{{ v.descripcion }}</ion-card-title>
+          <ion-card-subtitle>{{ v.clienteNombre || 'Cliente #' + v.clienteId }}</ion-card-subtitle>
+        </ion-card-header>
+        <ion-card-content>
+          <div class="meta">
+            <span>Total: <strong>{{ formatCurrency(v.valorTotal) }}</strong></span>
+            <span class="saldo">Saldo: {{ formatCurrency(v.saldoPendiente) }}</span>
+          </div>
+          <div class="meta muted">{{ v.numeroCuotas }} cuotas · Inicio {{ formatDate(v.fechaInicioPagos) }}</div>
+        </ion-card-content>
+      </ion-card>
+    }
+  }
+</div>

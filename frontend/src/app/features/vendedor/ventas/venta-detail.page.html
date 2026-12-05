@@ -1,0 +1,31 @@
+<div class="page-padding">
+  <ion-button fill="clear" routerLink="/vendedor/ventas">← Volver a ventas</ion-button>
+
+  @if (loading()) {
+    <div class="center"><ion-spinner></ion-spinner></div>
+  } @else if (error()) {
+    <ion-text color="danger">{{ error() }}</ion-text>
+  } @else if (venta(); as v) {
+    <ion-card>
+      <ion-card-header>
+        <ion-card-title>{{ v.descripcion }}</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <dl class="detail-list">
+          <div><dt>Cliente</dt><dd>{{ v.clienteNombre || v.clienteId }}</dd></div>
+          <div><dt>Estado</dt><dd>{{ v.estado }}</dd></div>
+          <div><dt>Valor total</dt><dd>{{ formatCurrency(v.valorTotal) }}</dd></div>
+          <div><dt>Valor abonado</dt><dd>{{ formatCurrency(v.valorAbonado) }}</dd></div>
+          <div><dt>Saldo pendiente</dt><dd class="saldo">{{ formatCurrency(v.saldoPendiente) }}</dd></div>
+          <div><dt>Cuotas</dt><dd>{{ v.numeroCuotas }} ({{ v.periodicidad }})</dd></div>
+          <div><dt>Inicio pagos</dt><dd>{{ formatDate(v.fechaInicioPagos) }}</dd></div>
+        </dl>
+        <div class="actions">
+          <ion-button [routerLink]="['/vendedor/ventas', v.id, 'cuotas']">Ver cuotas</ion-button>
+          <ion-button fill="outline" [routerLink]="['/vendedor/ventas', v.id, 'abonos']">Historial abonos</ion-button>
+          <ion-button color="success" [routerLink]="['/vendedor/ventas', v.id, 'abono', 'nuevo']">Registrar abono</ion-button>
+        </div>
+      </ion-card-content>
+    </ion-card>
+  }
+</div>

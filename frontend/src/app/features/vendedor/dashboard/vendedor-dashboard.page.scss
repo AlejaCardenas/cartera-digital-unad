@@ -1,0 +1,18 @@
+.stat-value {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--cdu-primary);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}

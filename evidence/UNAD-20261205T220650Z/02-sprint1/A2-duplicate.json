@@ -1,0 +1,2 @@
+{"timestamp":"2026-12-05T22:06:51.635521Z","status":409,"code":"DUPLICATE_IDENTIFICACION","message":"Ya existe un cliente con esa identificación para este vendedor","details":[]}
+HTTP:409

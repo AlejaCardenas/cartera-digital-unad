@@ -1,0 +1,32 @@
+.detail-list {
+  display: grid;
+  gap: 0.65rem;
+  margin-bottom: 1rem;
+}
+
+.detail-list dt {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: var(--cdu-text-muted);
+}
+
+.detail-list dd {
+  margin: 0.1rem 0 0;
+  font-weight: 600;
+}
+
+.saldo {
+  color: var(--cdu-pending);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}

@@ -1,0 +1,17 @@
+.sim-card {
+  margin-top: 1rem;
+}
+
+.cuota-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  font-size: 0.9rem;
+}
+
+.cuota-table th,
+.cuota-table td {
+  padding: 0.45rem 0.35rem;
+  border-bottom: 1px solid rgba(11, 58, 103, 0.08);
+  text-align: left;
+}

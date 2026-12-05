@@ -1,0 +1,5 @@
+    descripcion    | valor_total | valor_abonado | estado  
+-------------------+-------------+---------------+---------
+ Televisor 55 demo |   600000.00 |     150000.00 | PARCIAL
+(1 row)
+

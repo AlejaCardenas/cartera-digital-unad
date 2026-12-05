@@ -1,0 +1,10 @@
+ numero_cuota |   valor   | valor_pagado |  estado   
+--------------+-----------+--------------+-----------
+            1 | 100000.00 |    100000.00 | PAGADA
+            2 | 100000.00 |     50000.00 | PARCIAL
+            3 | 100000.00 |         0.00 | PENDIENTE
+            4 | 100000.00 |         0.00 | PENDIENTE
+            5 | 100000.00 |         0.00 | PENDIENTE
+            6 | 100000.00 |         0.00 | PENDIENTE
+(6 rows)
+

@@ -1,0 +1,37 @@
+<div class="page-padding">
+  <header class="page-header">
+    <h1>Gestión de abonos</h1>
+    <p>Apruebe o rechace abonos pendientes de transferencia/Nequi</p>
+  </header>
+
+  @if (loading()) {
+    <div class="center"><ion-spinner></ion-spinner></div>
+  } @else if (error()) {
+    <ion-text color="danger">{{ error() }}</ion-text>
+  } @else if (abonos().length === 0) {
+    <p class="empty">No hay abonos en el sistema.</p>
+  } @else {
+    @for (a of abonos(); track a.id) {
+      <ion-card>
+        <ion-card-header>
+          <ion-card-title>{{ formatCurrency(a.valor) }} — {{ a.medioPago }}</ion-card-title>
+        </ion-card-header>
+        <ion-card-content>
+          <p><strong>Vendedor:</strong> {{ a.vendedorNombre || '—' }}</p>
+          <p><strong>Cliente:</strong> {{ a.clienteNombre || '—' }}</p>
+          <p><strong>Venta:</strong> {{ a.ventaDescripcion || a.ventaId }}</p>
+          <p>{{ formatDate(a.fecha) }}</p>
+          <app-estado-abono-badge [estado]="a.estado"></app-estado-abono-badge>
+          @if (a.estado === 'PENDIENTE') {
+            <div class="actions">
+              <ion-button color="success" (click)="aprobar(a.id)" [disabled]="actionId() === a.id">Aprobar</ion-button>
+              <ion-button color="danger" fill="outline" (click)="rechazar(a.id)" [disabled]="actionId() === a.id">
+                Rechazar
+              </ion-button>
+            </div>
+          }
+        </ion-card-content>
+      </ion-card>
+    }
+  }
+</div>

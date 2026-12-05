@@ -1,0 +1,2 @@
+{"timestamp": "2026-12-05T22:09:05.732382Z", "status": 404, "code": "CLIENTE_NOT_FOUND", "message": "Cliente no encontrado", "details": []}
+HTTP:404

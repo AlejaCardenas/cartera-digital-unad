@@ -1,0 +1,54 @@
+<ion-content class="login-page" fullscreen>
+  <div class="login-wrap">
+    <ion-card class="login-card">
+      <ion-card-header>
+        <ion-card-title>Cartera Digital UNAD</ion-card-title>
+        <ion-card-subtitle>Inicie sesión para continuar</ion-card-subtitle>
+      </ion-card-header>
+      <ion-card-content>
+        <form [formGroup]="form" (ngSubmit)="submit()" novalidate>
+          <ion-list lines="full" class="form-list">
+            <ion-item>
+              <ion-input
+                label="Correo electrónico"
+                labelPlacement="stacked"
+                type="email"
+                autocomplete="email"
+                formControlName="email"
+                placeholder="vendedor.a@example.test"
+              ></ion-input>
+            </ion-item>
+            @if (form.controls.email.touched && form.controls.email.invalid) {
+              <ion-note color="danger">Ingrese un correo válido.</ion-note>
+            }
+            <ion-item>
+              <ion-input
+                label="Contraseña"
+                labelPlacement="stacked"
+                type="password"
+                autocomplete="current-password"
+                formControlName="password"
+                placeholder="Su contraseña de demostración"
+              ></ion-input>
+            </ion-item>
+          </ion-list>
+
+          @if (error()) {
+            <ion-text color="danger"><p class="error-msg">{{ error() }}</p></ion-text>
+          }
+
+          <ion-button expand="block" type="submit" [disabled]="loading()">
+            @if (loading()) {
+              <ion-spinner name="crescent"></ion-spinner>
+            } @else {
+              Ingresar
+            }
+          </ion-button>
+        </form>
+        <p class="hint">
+          Demo: vendedor.a@example.test · admin.unad@example.test (consulte credenciales locales del proyecto).
+        </p>
+      </ion-card-content>
+    </ion-card>
+  </div>
+</ion-content>

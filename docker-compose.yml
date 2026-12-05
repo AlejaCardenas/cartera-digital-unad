@@ -1,0 +1,22 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: cartera-digital-unad-postgres
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-cartera_digital_unad}
+      POSTGRES_USER: ${POSTGRES_USER:-cartera_unad}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+    ports:
+      - "127.0.0.1:15433:5432"
+    volumes:
+      - cartera-digital-unad-postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-cartera_unad} -d ${POSTGRES_DB:-cartera_digital_unad}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+volumes:
+  cartera-digital-unad-postgres-data:
+    name: cartera-digital-unad-postgres-data

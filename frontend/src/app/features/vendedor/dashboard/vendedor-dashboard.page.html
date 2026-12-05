@@ -1,0 +1,38 @@
+<div class="page-padding">
+  <header class="page-header">
+    <h1>Panel del vendedor</h1>
+    <p>Resumen de su cartera asignada</p>
+  </header>
+
+  @if (loading()) {
+    <div class="center"><ion-spinner></ion-spinner></div>
+  } @else {
+    <ion-grid>
+      <ion-row>
+        <ion-col size="12" sizeMd="4">
+          <ion-card class="stat-card">
+            <ion-card-header><ion-card-title>Clientes</ion-card-title></ion-card-header>
+            <ion-card-content><span class="stat-value">{{ totalClientes() }}</span></ion-card-content>
+          </ion-card>
+        </ion-col>
+        <ion-col size="12" sizeMd="4">
+          <ion-card class="stat-card">
+            <ion-card-header><ion-card-title>Ventas activas</ion-card-title></ion-card-header>
+            <ion-card-content><span class="stat-value">{{ totalVentas() }}</span></ion-card-content>
+          </ion-card>
+        </ion-col>
+        <ion-col size="12" sizeMd="4">
+          <ion-card class="stat-card">
+            <ion-card-header><ion-card-title>Saldo pendiente</ion-card-title></ion-card-header>
+            <ion-card-content><span class="stat-value">{{ formatCurrency(saldoCartera()) }}</span></ion-card-content>
+          </ion-card>
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+
+    <div class="actions">
+      <ion-button routerLink="/vendedor/clientes/nuevo">Registrar cliente</ion-button>
+      <ion-button fill="outline" routerLink="/vendedor/ventas/nueva">Nueva venta a crédito</ion-button>
+    </div>
+  }
+</div>

@@ -1,0 +1,41 @@
+<div class="page-padding">
+  <header class="page-header row-between">
+    <div>
+      <h1>Clientes</h1>
+      <p>Busque y gestione su cartera de clientes</p>
+    </div>
+    <ion-button routerLink="/vendedor/clientes/nuevo">Nuevo cliente</ion-button>
+  </header>
+
+  <ion-item class="search-box" lines="none">
+    <ion-icon name="search-outline" slot="start" aria-hidden="true"></ion-icon>
+    <ion-input
+      [formControl]="busqueda"
+      placeholder="Buscar por nombre, identificación o teléfono"
+      aria-label="Buscar clientes"
+    ></ion-input>
+  </ion-item>
+
+  @if (loading()) {
+    <div class="center"><ion-spinner></ion-spinner></div>
+  } @else if (error()) {
+    <ion-text color="danger">{{ error() }}</ion-text>
+  } @else if (clientes().length === 0) {
+    <p class="empty">No hay clientes que coincidan con la búsqueda.</p>
+  } @else {
+    <ion-list class="card-list">
+      @for (c of clientes(); track c.id) {
+        <ion-card button [routerLink]="['/vendedor/clientes', c.id]">
+          <ion-card-header>
+            <ion-card-title>{{ c.nombre }} {{ c.apellidos }}</ion-card-title>
+            <ion-card-subtitle>ID {{ c.identificacion }}</ion-card-subtitle>
+          </ion-card-header>
+          <ion-card-content>
+            <ion-icon name="person-outline"></ion-icon>
+            {{ c.telefono }}
+          </ion-card-content>
+        </ion-card>
+      }
+    </ion-list>
+  }
+</div>

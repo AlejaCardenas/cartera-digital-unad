@@ -1,0 +1,46 @@
+<div class="page-padding">
+  <header class="page-header">
+    <h1>Registrar cliente</h1>
+    <p>Complete los datos del nuevo cliente</p>
+  </header>
+
+  <ion-card>
+    <ion-card-header><ion-card-title>Datos personales</ion-card-title></ion-card-header>
+    <ion-card-content>
+      <form [formGroup]="form" (ngSubmit)="submit()">
+        <ion-list lines="full">
+          <ion-item>
+            <ion-input label="Identificación" labelPlacement="stacked" formControlName="identificacion"></ion-input>
+          </ion-item>
+          <ion-item>
+            <ion-input label="Nombre" labelPlacement="stacked" formControlName="nombre"></ion-input>
+          </ion-item>
+          <ion-item>
+            <ion-input label="Apellidos" labelPlacement="stacked" formControlName="apellidos"></ion-input>
+          </ion-item>
+          <ion-item>
+            <ion-input label="Teléfono" labelPlacement="stacked" type="tel" formControlName="telefono"></ion-input>
+          </ion-item>
+          <ion-item>
+            <ion-input label="Correo (opcional)" labelPlacement="stacked" type="email" formControlName="correo"></ion-input>
+          </ion-item>
+          <ion-item>
+            <ion-input label="Dirección (opcional)" labelPlacement="stacked" formControlName="direccion"></ion-input>
+          </ion-item>
+        </ion-list>
+
+        @if (error()) {
+          <ion-text color="danger"><p>{{ error() }}</p></ion-text>
+        }
+
+        <ion-button expand="block" type="submit" [disabled]="loading()">
+          @if (loading()) {
+            <ion-spinner name="crescent"></ion-spinner>
+          } @else {
+            Guardar cliente
+          }
+        </ion-button>
+      </form>
+    </ion-card-content>
+  </ion-card>
+</div>

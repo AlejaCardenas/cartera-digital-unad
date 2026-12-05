@@ -1,0 +1,10 @@
+{
+  "http": 409,
+  "body": {
+    "timestamp": "2026-12-05T22:09:05.615194Z",
+    "status": 409,
+    "code": "DUPLICATE_IDENTIFICACION",
+    "message": "Ya existe un cliente con esa identificación para este vendedor",
+    "details": []
+  }
+}

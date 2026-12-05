@@ -1,0 +1,36 @@
+.login-page {
+  --background: linear-gradient(160deg, #0b3a67 0%, #4ea1d3 55%, #f4f7fb 55%);
+}
+
+.login-wrap {
+  display: flex;
+  min-height: 100%;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.login-card {
+  width: min(420px, 100%);
+  margin: 0;
+  border-radius: 16px;
+  box-shadow: 0 12px 40px rgba(11, 58, 103, 0.18);
+}
+
+.form-list {
+  margin-bottom: 1rem;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.error-msg {
+  margin: 0.5rem 0 1rem;
+  font-size: 0.9rem;
+}
+
+.hint {
+  margin-top: 1rem;
+  font-size: 0.78rem;
+  color: var(--cdu-text-muted);
+  line-height: 1.4;
+}

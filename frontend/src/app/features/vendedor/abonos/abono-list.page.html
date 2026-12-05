@@ -1,0 +1,33 @@
+<div class="page-padding">
+  <header class="page-header row-between">
+    <div><h1>Abonos de la venta</h1></div>
+    <ion-button [routerLink]="['/vendedor/ventas', ventaId, 'abono', 'nuevo']">Nuevo abono</ion-button>
+  </header>
+  <ion-button fill="clear" [routerLink]="['/vendedor/ventas', ventaId]">← Detalle de venta</ion-button>
+
+  @if (loading()) {
+    <div class="center"><ion-spinner></ion-spinner></div>
+  } @else if (error()) {
+    <ion-text color="danger">{{ error() }}</ion-text>
+  } @else if (abonos().length === 0) {
+    <p class="empty">No hay abonos registrados.</p>
+  } @else {
+    @for (a of abonos(); track a.id) {
+      <ion-card>
+        <ion-card-header>
+          <ion-card-title>{{ formatCurrency(a.valor) }} · {{ a.medioPago }}</ion-card-title>
+        </ion-card-header>
+        <ion-card-content>
+          <p>{{ formatDate(a.fecha) }}</p>
+          <app-estado-abono-badge [estado]="a.estado"></app-estado-abono-badge>
+          @if (a.referencia) {
+            <p class="muted">Ref: {{ a.referencia }}</p>
+          }
+          @if (a.observacion) {
+            <p class="muted">{{ a.observacion }}</p>
+          }
+        </ion-card-content>
+      </ion-card>
+    }
+  }
+</div>

@@ -1,0 +1,26 @@
+RUN_ID,HU,Caso,Metodo,Ruta,Entrada_clave,Resultado_esperado,Estado,Evidencia
+UNAD-20261205T220856Z,HU-A1,Login invalido,POST,/api/auth/login,email/password incorrectos,HTTP 401,PASS,evidence/UNAD-20261205T220856Z/02-sprint1/A1-login-bad.json
+UNAD-20261205T220856Z,HU-A1,Login OK,POST,/api/auth/login,VENDOR_A creds locales,HTTP 200 token,PASS,evidence/UNAD-20261205T220856Z/02-sprint1/A1-login-ok.sanitized.json
+UNAD-20261205T220856Z,HU-A1,Perfil,GET,/api/auth/me,Bearer vendedor,rol VENDEDOR,PASS,evidence/UNAD-20261205T220856Z/02-sprint1/A1-me.json
+UNAD-20261205T220856Z,HU-A2,Crear cliente,POST,/api/clientes,datos validos,HTTP 201,PASS,evidence/UNAD-20261205T220856Z/02-sprint1/A2-create.json
+UNAD-20261205T220856Z,HU-A2,Validacion,POST,/api/clientes,campos vacios,HTTP 400,PASS,evidence/UNAD-20261205T220856Z/02-sprint1/A2-invalid.json
+UNAD-20261205T220856Z,HU-A2,Duplicado,POST,/api/clientes,misma identificacion,HTTP 409,PASS,evidence/UNAD-20261205T220856Z/02-sprint1/A2-duplicate.json
+UNAD-20261205T220856Z,HU-A3,Listar,GET,/api/clientes?q=Pedro,Bearer,contiene cliente,PASS,evidence/UNAD-20261205T220856Z/02-sprint1/A3-list.json
+UNAD-20261205T220856Z,HU-A3,Detalle,GET,/api/clientes/{id},Bearer,HTTP 200,PASS,evidence/UNAD-20261205T220856Z/02-sprint1/A3-detail.json
+UNAD-20261205T220856Z,HU-A3,Aislamiento,GET,/api/clientes/{id},Bearer vendedor B,HTTP 404,PASS,evidence/UNAD-20261205T220856Z/06-security/A3-alien-cliente.txt
+UNAD-20261205T220856Z,HU-A4,Simular,POST,/api/ventas/simular,600000 6 MENSUAL,sumaCuotas 600000,PASS,evidence/UNAD-20261205T220856Z/03-sprint2/A4-simular.json
+UNAD-20261205T220856Z,HU-A4,Crear venta,POST,/api/ventas,mismo body,HTTP 201,PASS,evidence/UNAD-20261205T220856Z/03-sprint2/A4-create.json
+UNAD-20261205T220856Z,HU-A4,Invalida,POST,/api/ventas,valor 0,HTTP 400,PASS,evidence/UNAD-20261205T220856Z/03-sprint2/A4-invalid.json
+UNAD-20261205T220856Z,HU-A5,Listar ventas,GET,/api/ventas,Bearer,HTTP 200,PASS,evidence/UNAD-20261205T220856Z/03-sprint2/A5-list.json
+UNAD-20261205T220856Z,HU-A5,Detalle saldo,GET,/api/ventas/{id},Bearer,saldoPendiente 600000,PASS,evidence/UNAD-20261205T220856Z/03-sprint2/A5-detail.json
+UNAD-20261205T220856Z,HU-A6,Cuotas iniciales,GET,/api/ventas/{id}/cuotas,Bearer,6 cuotas,PASS,evidence/UNAD-20261205T220856Z/03-sprint2/A6-cuotas.json
+UNAD-20261205T220856Z,HU-A7,Abono efectivo,POST,/api/ventas/{id}/abonos,100000 EFECTIVO,APROBADO saldo 500000,PASS,evidence/UNAD-20261205T220856Z/04-sprint3/A7-efectivo.json
+UNAD-20261205T220856Z,HU-A7,Transferencia pendiente,POST,/api/ventas/{id}/abonos,50000 TRANSFERENCIA,PENDIENTE saldo 500000,PASS,evidence/UNAD-20261205T220856Z/04-sprint3/A7-transfer-pendiente.json
+UNAD-20261205T220856Z,HU-A7,Monto cero,POST,/api/ventas/{id}/abonos,valor 0,HTTP 400,PASS,evidence/UNAD-20261205T220856Z/04-sprint3/A7-zero.json
+UNAD-20261205T220856Z,HU-A7,Monto exceso,POST,/api/ventas/{id}/abonos,valor alto,HTTP 400/422,PASS,evidence/UNAD-20261205T220856Z/04-sprint3/A7-over.json
+UNAD-20261205T220856Z,HU-A8,Listar admin,GET,/api/admin/abonos,Bearer admin,HTTP 200,PASS,evidence/UNAD-20261205T220856Z/04-sprint3/A8-list.json
+UNAD-20261205T220856Z,HU-A8,Vendedor forbidden,GET,/api/admin/abonos,Bearer vendedor,HTTP 403,PASS,evidence/UNAD-20261205T220856Z/06-security/A8-vendor-forbidden.txt
+UNAD-20261205T220856Z,HU-A8,Aprobar,PATCH,/api/admin/abonos/{id}/aprobar,Bearer admin,APROBADO saldo 450000,PASS,evidence/UNAD-20261205T220856Z/04-sprint3/A8-aprobar.json
+UNAD-20261205T220856Z,HU-A6,Cuotas finales,GET,/api/ventas/{id}/cuotas,Bearer,c1 PAGADA c2 PARCIAL,PASS,evidence/UNAD-20261205T220856Z/04-sprint3/A6-cuotas-after-abonos.json
+UNAD-20261205T220856Z,SEC-01,Sin token,GET,/api/clientes,sin Authorization,HTTP 401/403,PASS,evidence/UNAD-20261205T220856Z/06-security/unauth-clientes.txt
+UNAD-20261205T220856Z,UT-01,CuotaCalculator,mvn test,N/A,N/A,2 tests PASS,PASS,evidence/UNAD-20261205T220856Z/08-final/unit-tests.log

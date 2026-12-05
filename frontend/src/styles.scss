@@ -1,0 +1,78 @@
+@import '@ionic/angular/css/core.css';
+@import '@ionic/angular/css/normalize.css';
+@import '@ionic/angular/css/structure.css';
+@import '@ionic/angular/css/typography.css';
+@import '@ionic/angular/css/display.css';
+@import '@ionic/angular/css/padding.css';
+@import '@ionic/angular/css/float-elements.css';
+@import '@ionic/angular/css/text-alignment.css';
+@import '@ionic/angular/css/text-transformation.css';
+@import '@ionic/angular/css/flex-utils.css';
+
+:root {
+  --cdu-primary: #0b3a67;
+  --cdu-secondary: #4ea1d3;
+  --cdu-success: #2e7d4f;
+  --cdu-pending: #d4a017;
+  --cdu-error: #c62828;
+  --cdu-background: #f4f7fb;
+  --cdu-surface: #ffffff;
+  --cdu-text: #1b2a3a;
+  --cdu-text-muted: #5c6b7a;
+
+  --ion-color-primary: #0b3a67;
+  --ion-color-primary-rgb: 11, 58, 103;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #0a335b;
+  --ion-color-primary-tint: #234e76;
+
+  --ion-color-secondary: #4ea1d3;
+  --ion-color-success: #2e7d4f;
+  --ion-color-warning: #d4a017;
+  --ion-color-danger: #c62828;
+
+  --ion-background-color: var(--cdu-background);
+  --ion-text-color: var(--cdu-text);
+}
+
+html,
+body {
+  height: 100%;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: var(--cdu-background);
+  color: var(--cdu-text);
+}
+
+.page-padding {
+  padding: 1rem 1rem 2rem;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.page-header h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.45rem;
+  color: var(--cdu-primary);
+}
+
+.page-header p {
+  margin: 0 0 1rem;
+  color: var(--cdu-text-muted);
+}
+
+ion-card {
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(11, 58, 103, 0.07);
+  --background: var(--cdu-surface);
+}
+
+ion-button {
+  --border-radius: 10px;
+  text-transform: none;
+  font-weight: 600;
+}
+
+.stat-card {
+  height: 100%;
+}

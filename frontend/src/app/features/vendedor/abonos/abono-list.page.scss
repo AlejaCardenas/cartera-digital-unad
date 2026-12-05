@@ -1,0 +1,21 @@
+.row-between {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.muted {
+  color: var(--cdu-text-muted);
+  font-size: 0.85rem;
+}
+
+.empty {
+  color: var(--cdu-text-muted);
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}

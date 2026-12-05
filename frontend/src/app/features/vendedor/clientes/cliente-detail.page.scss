@@ -1,0 +1,23 @@
+.detail-list {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0 0 1.25rem;
+}
+
+.detail-list dt {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: var(--cdu-text-muted);
+  margin: 0;
+}
+
+.detail-list dd {
+  margin: 0.15rem 0 0;
+  font-weight: 600;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
