@@ -17,7 +17,7 @@ El prototipo TRL4 UNAD vivía **dentro** de `cartera-application/cartera-unad-tr
 |------|--------|-----------|
 | 1 | Detener procesos académicos de forma segura | Sin impacto en servicios comerciales en 5432 |
 | 2 | `docker compose down` + eliminar contenedor/volumen académico TRL4 | Puerto 15432 liberado |
-| 3 | Backup de diffs de env **solo académicos** | `_rollback-backup-unad-trl4-*` |
+| 3 | Backup de diffs de env **solo académicos** | carpeta local `_rollback-backup-unad-trl4-*` (fuera del repo público) |
 | 4 | Eliminar worktrees académicos (`git worktree remove --force` tras backup) | Worktrees académicos fuera del comercial |
 | 5 | Eliminar carpeta académica anidada | `cartera-unad-trl4` retirada del árbol comercial |
 
@@ -65,7 +65,7 @@ Acciones adicionales seguras:
 - `docker compose -p infra down -v` para eliminar el proyecto Compose huérfano.
 - Eliminación del contenedor/volumen `cartera-unad-trl4` / `infra_cartera_unad_trl4_pgdata`.
 - Remoción/prune de worktrees académicos y carpeta `cartera-unad-trl4`.
-- Respaldo round-2 en `_rollback-backup-unad-trl4-round2-*`.
+- Respaldo round-2 en carpeta local `_rollback-backup-unad-trl4-round2-*` (fuera del repo público).
 
 Verificación posterior:
 - Carpeta académica antigua ausente.

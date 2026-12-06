@@ -4,12 +4,17 @@
 !**/.env.example
 **/academic.env
 **/local.env
+.demo-credentials.local
+
+# Documentos académicos con datos personales del grupo (no públicos)
+docs/academic/source/
 
 # IDE / OS
 .idea/
 .vscode/
 *.iml
 .DS_Store
+**/.DS_Store
 Thumbs.db
 
 # Backend
@@ -34,7 +39,13 @@ tmp/
 
 # Evidence may include large binaries - keep structure, ignore huge dumps if needed
 evidence/**/*.mp4
-.demo-credentials.local
 frontend/evidence/
 frontend/test-results/
 frontend/playwright-report/
+
+# Túnel público temporal (URL efímera / PIDs)
+infrastructure/tunnel/*.pid
+infrastructure/tunnel/public-url.txt
+infrastructure/tunnel/DEMO_PUBLIC.md
+infrastructure/bin/cloudflared
+infrastructure/logs/

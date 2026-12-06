@@ -1,7 +1,7 @@
 # Informe final — Reestructuración académica Cartera Digital UNAD
 
 **Fecha:** 2026-12-06  
-**Proyecto:** `cartera-digital-unad` (único directorio autorizado)  
+**Proyecto:** `cartera-digital-unad` (repositorio académico independiente)  
 **Backup local:** `backup/pre-reestructura-20261206T152257Z`  
 **RUN_ID nuevas evidencias:** `UNAD-20261206T152932Z`  
 **Evidencias previas conservadas:** `evidence/UNAD-20261205T*`
