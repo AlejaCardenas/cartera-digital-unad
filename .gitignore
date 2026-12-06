@@ -37,8 +37,8 @@ frontend/evidence/
 tmp/
 .coverage/
 
-# Evidence may include large binaries - keep structure, ignore huge dumps if needed
-evidence/**/*.mp4
+# Evidencias técnicas locales de laboratorio (la presentación pública vive en evidencias/)
+evidence/
 frontend/evidence/
 frontend/test-results/
 frontend/playwright-report/

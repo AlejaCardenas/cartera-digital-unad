@@ -1,0 +1,7 @@
+Corrida oficial de aceptación: UNAD-20261206T152932Z
+Corrida visual menú/datos demo: UNAD-20261206T160500Z
+Commit de referencia previo a reorganización académica: af9da112e2896c186d25d7bfd6e54ac6abe4e859
+Resultado: SCRUM-1…SCRUM-8 PASS (API + UI)
+Saldo canónico final UAT: 450000
+Artefactos técnicos completos (JSON API, logs, corridas preliminares):
+  respaldo externo evidence-technical-20261206T211733Z

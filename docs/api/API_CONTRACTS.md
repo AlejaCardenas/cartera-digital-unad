@@ -132,4 +132,4 @@ Rechaza sin impacto en saldo.
 
 ## Evidencia contractual
 
-Respuestas JSON almacenadas por historia en `evidence/UNAD-20261205T220856Z/02-sprint1`, `03-sprint2`, `04-sprint3`.
+Resumen de aceptación: `evidencias/08-validacion-funcional/uat-summary.json`. Artefactos JSON detallados en respaldo técnico externo.

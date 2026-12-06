@@ -1,7 +1,0 @@
-academic_folder_absent=no
-unad_docker=1
-rh01_head=0776f11272309bd4b82ea524098f7caf841899e0
-rh01_porcelain=55
-portal_branch=fix/ux-reglas-calendario-ventas
-mobile_branch=fix/ux-calendario-ventas-vendedores
-backend_unad_wt=1

@@ -1,2 +1,0 @@
-{"timestamp":"2026-12-05T22:06:51.588128Z","status":400,"code":"VALIDATION_ERROR","message":"Datos de entrada inválidos","details":["apellidos: must not be blank","nombre: must not be blank","telefono: must not be blank","identificacion: must not be blank"]}
-HTTP:400

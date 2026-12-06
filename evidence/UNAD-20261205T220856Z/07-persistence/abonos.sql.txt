@@ -1,6 +1,0 @@
-  medio_pago   |   valor   |  estado  
----------------+-----------+----------
- EFECTIVO      | 100000.00 | APROBADO
- TRANSFERENCIA |  50000.00 | APROBADO
-(2 rows)
-

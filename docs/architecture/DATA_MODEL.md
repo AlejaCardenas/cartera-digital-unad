@@ -95,4 +95,4 @@ Distribución del monto de un abono **aprobado** entre cuotas (waterfall por nú
 
 ## Evidencia de persistencia (UAT)
 
-Consultas SQL exportadas en `evidence/UNAD-20261205T220856Z/07-persistence/` confirman estados de cuotas tras flujo canónico (cuota 1 PAGADA, 2 PARCIAL 50 000, etc.).
+El flujo canónico UAT confirma estados de cuotas tras abonos (p. ej. cuota 1 PAGADA, parcialidades según abonos). Artefactos SQL de laboratorio están en el respaldo técnico externo.

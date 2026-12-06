@@ -28,7 +28,7 @@
 
 ## Criterios de aceptación (resumen)
 
-Cada HU se valida en `scripts/run-api-uat.py` y evidencia en `evidence/UNAD-20261205T220856Z/`.
+Cada HU se valida en `scripts/run-api-uat.py`. Resumen público: `evidencias/08-validacion-funcional/` y `docs/matriz-historias.md`.
 
 - **HU-A1:** login OK + `/me` rol VENDEDOR; login malo → 401
 - **HU-A2:** create 201; vacíos → 400; duplicado → 409

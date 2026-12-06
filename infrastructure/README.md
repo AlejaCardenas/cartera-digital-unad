@@ -20,4 +20,4 @@ Backend y frontend **no** se ejecutan en Docker en este prototipo; se levantan c
 
 ## Separación del entorno comercial
 
-Puertos académicos (15433 / 18081 / 18200) evitan colisión con instalaciones comerciales típicas (por ejemplo PostgreSQL en 5432). Ver `docs/academic/ROLLBACK_ACADEMIC_SETUP_REPORT.md` sobre la migración desde worktrees embebidos.
+Puertos académicos (15433 / 18081 / 18200) evitan colisión con instalaciones comerciales típicas (por ejemplo PostgreSQL en 5432).

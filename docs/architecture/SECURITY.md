@@ -48,7 +48,7 @@
 | Vendedor B accede cliente de A | `06-security/A3-alien-cliente.txt` | 404 `CLIENTE_NOT_FOUND` |
 | Vendedor en `/api/admin/abonos` | `06-security/A8-vendor-forbidden.txt` | HTTP 403 |
 
-Detalle: `docs/testing/SECURITY_TEST_RESULTS.md`.
+Detalle operativo: `docs/informe-pruebas.md` y separación de roles en UAT (`UNAD-20261206T152932Z`).
 
 ## Limitaciones conocidas (TRL4)
 

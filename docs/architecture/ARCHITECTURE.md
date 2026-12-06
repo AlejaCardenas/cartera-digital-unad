@@ -62,7 +62,7 @@ flowchart LR
 | ARQ-03 | Aplicación de abonos en servicio transaccional | Consistencia saldo/cuotas |
 | ARQ-04 | Ionic para UI responsive | Una base web/móvil para demo |
 
-Detalle ampliado: `docs/academic/IMPLEMENTATION_DECISIONS.md`.
+Vista académica resumida: `docs/arquitectura.md`.
 
 ## 8. Identidad visual (provisional)
 

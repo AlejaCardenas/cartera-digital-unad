@@ -1,9 +1,0 @@
-timestamp=2026-12-05T22:13:38Z
-java=openjdk version "21.0.10" 2026-01-20
-node=v22.20.0
-docker=Docker version 24.0.6, build ed223bc
-backend=COMMAND   PID                   USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
-frontend=COMMAND   PID                   USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
-postgres=cartera-digital-unad-postgres 127.0.0.1:15433->5432/tcp Up 9 minutes (healthy)
-git_remotes=0
-project=cartera-digital-unad
