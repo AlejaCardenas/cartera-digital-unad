@@ -1,0 +1,61 @@
+<div class="page-padding">
+  <header class="page-header row-between">
+    <div>
+      <h1>Historial de abonos</h1>
+      <p>Consulte cliente, fecha, valor y estado de cada abono (SCRUM-8).</p>
+    </div>
+  </header>
+
+  <div class="toolbar-filters">
+    <label class="native-field filter-item">
+      <span>Filtrar por estado</span>
+      <select [ngModel]="filtroEstado()" (ngModelChange)="onFiltroChange($event)">
+        <option value="">Todos</option>
+        <option value="APROBADO">Aprobado</option>
+        <option value="PENDIENTE">Pendiente</option>
+        <option value="RECHAZADO">Rechazado</option>
+      </select>
+    </label>
+  </div>
+
+  @if (loading()) {
+    <div class="center"><ion-spinner></ion-spinner></div>
+  } @else if (error()) {
+    <ion-text color="danger"><p>{{ error() }}</p></ion-text>
+  } @else if (abonos().length === 0) {
+    <p class="empty">No hay abonos registrados.</p>
+  } @else {
+    <div class="table-wrap" role="region" aria-label="Historial de abonos">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Cliente</th>
+            <th>Fecha</th>
+            <th>Valor</th>
+            <th>Estado</th>
+            <th>Venta</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (a of abonos(); track a.id) {
+            <tr>
+              <td>{{ a.clienteNombre || '—' }}</td>
+              <td>{{ formatDate(a.fecha) }}</td>
+              <td class="num">{{ formatCurrency(a.valor) }}</td>
+              <td><app-estado-abono-badge [estado]="a.estado"></app-estado-abono-badge></td>
+              <td>
+                @if (a.ventaId) {
+                  <ion-button fill="clear" size="small" [routerLink]="['/vendedor/ventas', a.ventaId, 'abonos']">
+                    {{ a.ventaDescripcion || 'Ver' }}
+                  </ion-button>
+                } @else {
+                  —
+                }
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  }
+</div>

@@ -14,6 +14,8 @@ import { VentaDetailPage } from './features/vendedor/ventas/venta-detail.page';
 import { VentaCuotasPage } from './features/vendedor/ventas/venta-cuotas.page';
 import { AbonoListPage } from './features/vendedor/abonos/abono-list.page';
 import { AbonoFormPage } from './features/vendedor/abonos/abono-form.page';
+import { AbonoHistorialPage } from './features/vendedor/abonos/abono-historial.page';
+import { CuotasOverviewPage } from './features/vendedor/cuotas/cuotas-overview.page';
 import { AdminDashboardPage } from './features/admin/dashboard/admin-dashboard.page';
 import { AdminAbonosPage } from './features/admin/abonos/admin-abonos.page';
 
@@ -35,6 +37,8 @@ export const routes: Routes = [
       { path: 'ventas/:id/cuotas', component: VentaCuotasPage },
       { path: 'ventas/:id/abonos', component: AbonoListPage },
       { path: 'ventas/:id/abono/nuevo', component: AbonoFormPage },
+      { path: 'cuotas', component: CuotasOverviewPage },
+      { path: 'abonos', component: AbonoHistorialPage },
     ],
   },
   {

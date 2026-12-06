@@ -12,22 +12,29 @@
   } @else if (abonos().length === 0) {
     <p class="empty">No hay abonos registrados.</p>
   } @else {
-    @for (a of abonos(); track a.id) {
-      <ion-card>
-        <ion-card-header>
-          <ion-card-title>{{ formatCurrency(a.valor) }} · {{ a.medioPago }}</ion-card-title>
-        </ion-card-header>
-        <ion-card-content>
-          <p>{{ formatDate(a.fecha) }}</p>
-          <app-estado-abono-badge [estado]="a.estado"></app-estado-abono-badge>
-          @if (a.referencia) {
-            <p class="muted">Ref: {{ a.referencia }}</p>
+    <div class="table-wrap" role="region" aria-label="Abonos de la venta">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Cliente</th>
+            <th>Fecha</th>
+            <th>Valor</th>
+            <th>Estado</th>
+            <th>Medio</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (a of abonos(); track a.id) {
+            <tr>
+              <td>{{ a.clienteNombre || '—' }}</td>
+              <td>{{ formatDate(a.fecha) }}</td>
+              <td class="num">{{ formatCurrency(a.valor) }}</td>
+              <td><app-estado-abono-badge [estado]="a.estado"></app-estado-abono-badge></td>
+              <td>{{ a.medioPago }}</td>
+            </tr>
           }
-          @if (a.observacion) {
-            <p class="muted">{{ a.observacion }}</p>
-          }
-        </ion-card-content>
-      </ion-card>
-    }
+        </tbody>
+      </table>
+    </div>
   }
 </div>

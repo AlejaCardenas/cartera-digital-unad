@@ -1,0 +1,44 @@
+<div class="page-padding">
+  <header class="page-header">
+    <h1>Consulta de cuotas</h1>
+    <p>Seleccione una venta para ver fecha, valor y estado de cada cuota (SCRUM-6).</p>
+  </header>
+
+  @if (loading()) {
+    <div class="center"><ion-spinner></ion-spinner></div>
+  } @else if (error()) {
+    <ion-text color="danger"><p>{{ error() }}</p></ion-text>
+  } @else if (ventas().length === 0) {
+    <p class="empty">No hay ventas registradas. Cree una venta a crédito primero.</p>
+    <ion-button routerLink="/vendedor/ventas/nueva">Nueva venta</ion-button>
+  } @else {
+    <div class="table-wrap" role="region" aria-label="Ventas con plan de cuotas">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Cliente</th>
+            <th>Venta</th>
+            <th>Cuotas</th>
+            <th>Saldo</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (v of ventas(); track v.id) {
+            <tr>
+              <td>{{ v.clienteNombre || '—' }}</td>
+              <td>{{ v.descripcion }}</td>
+              <td>{{ v.numeroCuotas }}</td>
+              <td class="num saldo">{{ formatCurrency(v.saldoPendiente) }}</td>
+              <td>
+                <ion-button size="small" [routerLink]="['/vendedor/ventas', v.id, 'cuotas']">
+                  Ver cuotas
+                </ion-button>
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  }
+</div>

@@ -1,0 +1,16 @@
+{
+  "id": "f509704e-a678-40e0-a6ab-1cf1ab0284cd",
+  "ventaId": "e3874a0b-0317-4cf3-aeb0-e39a0a0f7697",
+  "ventaDescripcion": "Televisor 55 demo",
+  "clienteId": "9d5e8df5-7bcb-4e47-a5c2-2a44d85c8017",
+  "clienteNombre": "Pedro Ramírez",
+  "vendedorId": "d7d94f52-bca7-4d5c-a993-c1cab2cb2c22",
+  "vendedorNombre": "Vendedor Ana",
+  "valor": 100000.0,
+  "fecha": "2026-12-05",
+  "medioPago": "EFECTIVO",
+  "estado": "APROBADO",
+  "referencia": "caja-1",
+  "observacion": null,
+  "registradoEn": "2026-12-06T15:31:35.479653Z"
+}

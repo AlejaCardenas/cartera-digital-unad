@@ -1,0 +1,46 @@
+[
+  {
+    "id": "840755f7-61a8-44cc-9062-8b19fa03a3cb",
+    "identificacion": "9009009001",
+    "nombre": "Pedro",
+    "apellidos": "Ramírez",
+    "nombreCompleto": "Pedro Ramírez",
+    "telefono": "3009998877",
+    "correo": "pedro.ramirez@example.test",
+    "direccion": "Calle Falsa 123",
+    "registradoEn": "2026-12-05T22:06:51.476773Z"
+  },
+  {
+    "id": "5b378c30-b534-4d18-8be3-2ef9f9bb37a3",
+    "identificacion": "92612058325",
+    "nombre": "Pedro",
+    "apellidos": "Ramírez",
+    "nombreCompleto": "Pedro Ramírez",
+    "telefono": "3009998877",
+    "correo": "pedro.ramirez@example.test",
+    "direccion": "Calle Falsa 123",
+    "registradoEn": "2026-12-05T22:08:57.412981Z"
+  },
+  {
+    "id": "f1928619-9812-4810-bad5-b4396f07b7fc",
+    "identificacion": "92612058444",
+    "nombre": "Pedro",
+    "apellidos": "Ramírez",
+    "nombreCompleto": "Pedro Ramírez",
+    "telefono": "3009998877",
+    "correo": "pedro.ramirez@example.test",
+    "direccion": "Calle Falsa 123",
+    "registradoEn": "2026-12-05T22:09:05.581555Z"
+  },
+  {
+    "id": "9d5e8df5-7bcb-4e47-a5c2-2a44d85c8017",
+    "identificacion": "92612063087",
+    "nombre": "Pedro",
+    "apellidos": "Ramírez",
+    "nombreCompleto": "Pedro Ramírez",
+    "telefono": "3009998877",
+    "correo": "pedro.ramirez@example.test",
+    "direccion": "Calle Falsa 123",
+    "registradoEn": "2026-12-06T15:31:34.989331Z"
+  }
+]

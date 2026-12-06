@@ -11,17 +11,18 @@ test.describe('Cartera Digital UNAD — humo E2E', () => {
     test.skip(!apiDisponible, 'Defina E2E_API_READY=true cuando el backend esté arriba.');
 
     await page.goto('/login');
-    await expect(page.getByRole('heading', { name: 'Cartera Digital UNAD' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Inicio de sesión' })).toBeVisible();
 
-    await page.getByLabel('Correo electrónico').fill('vendedor.a@example.test');
-    await page.getByLabel('Contraseña').fill(process.env['E2E_VENDEDOR_PASSWORD'] ?? 'demo');
-    await page.getByRole('button', { name: 'Ingresar' }).click();
+    await page.locator('input[formcontrolname="email"]').fill('vendedor.a@example.test');
+    await page.locator('input[formcontrolname="password"]').fill(process.env['E2E_VENDEDOR_PASSWORD'] ?? 'demo');
+    await page.getByRole('button', { name: 'Iniciar sesión' }).click();
 
     await expect(page.getByText('Panel del vendedor')).toBeVisible({ timeout: 15_000 });
   });
 
   test('carga pantalla de login sin API', async ({ page }) => {
     await page.goto('/login');
-    await expect(page.getByRole('button', { name: 'Ingresar' })).toBeVisible();
+    await expect(page.getByRole('button', { name: 'Iniciar sesión' })).toBeVisible();
+    await expect(page.getByText('CARTERA DIGITAL')).toBeVisible();
   });
 });

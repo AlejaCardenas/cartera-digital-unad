@@ -1,42 +1,12 @@
 import { Component, inject, signal } from '@angular/core';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { Router } from '@angular/router';
-import {
-  IonButton,
-  IonCard,
-  IonCardContent,
-  IonCardHeader,
-  IonCardSubtitle,
-  IonCardTitle,
-  IonContent,
-  IonInput,
-  IonItem,
-  IonList,
-  IonNote,
-  IonSpinner,
-  IonText,
-} from '@ionic/angular/standalone';
 import { AuthService } from '../../../core/services/auth.service';
 
 @Component({
   selector: 'app-login',
   standalone: true,
-  imports: [
-    ReactiveFormsModule,
-    IonContent,
-    IonCard,
-    IonCardHeader,
-    IonCardTitle,
-    IonCardSubtitle,
-    IonCardContent,
-    IonList,
-    IonItem,
-    IonInput,
-    IonButton,
-    IonSpinner,
-    IonNote,
-    IonText,
-  ],
+  imports: [ReactiveFormsModule],
   templateUrl: './login.page.html',
   styleUrl: './login.page.scss',
 })
@@ -79,5 +49,12 @@ export class LoginPage {
         this.error.set('Credenciales inválidas. Verifique correo y contraseña.');
       },
     });
+  }
+
+  /** Botón de prototipo Figma: demuestra el criterio de error de SCRUM-1. */
+  probarAccesoInvalido(): void {
+    this.form.patchValue({ email: 'bad@example.test', password: 'wrong' });
+    this.form.markAllAsTouched();
+    this.submit();
   }
 }

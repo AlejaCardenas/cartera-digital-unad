@@ -1,0 +1,28 @@
+.toolbar-filters {
+  margin-bottom: 1rem;
+  max-width: 280px;
+}
+
+.filter-item {
+  --background: var(--cdu-surface);
+  border-radius: 10px;
+  border: 1px solid rgba(11, 58, 103, 0.12);
+}
+
+.row-between {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.empty {
+  color: var(--cdu-text-muted);
+}

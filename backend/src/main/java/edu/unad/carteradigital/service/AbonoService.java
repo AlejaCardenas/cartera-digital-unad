@@ -82,6 +82,20 @@ public class AbonoService {
         return abonoRepository.findByVentaIdOrderByRegistradoEnDesc(ventaId).stream().map(this::toResponse).toList();
     }
 
+    /** SCRUM-8 — historial de abonos del vendedor (cliente, fecha, valor, estado). */
+    @Transactional(readOnly = true)
+    public List<AbonoResponse> listarPorVendedor(UsuarioPrincipal principal, String estado) {
+        Usuario vendedor = requireVendedor(principal);
+        List<Abono> abonos;
+        if (estado != null && !estado.isBlank()) {
+            EstadoAbono e = EstadoAbono.valueOf(estado.trim().toUpperCase());
+            abonos = abonoRepository.findByVendedorIdAndEstadoOrderByRegistradoEnDesc(vendedor.getId(), e);
+        } else {
+            abonos = abonoRepository.findByVendedorIdOrderByRegistradoEnDesc(vendedor.getId());
+        }
+        return abonos.stream().map(this::toResponse).toList();
+    }
+
     @Transactional(readOnly = true)
     public List<AbonoResponse> listarAdmin(String estado) {
         List<Abono> abonos;

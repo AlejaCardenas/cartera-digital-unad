@@ -1,6 +1,6 @@
 import { Component, inject, OnInit, signal } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
-import { IonButton, IonCard, IonCardContent, IonCardHeader, IonCardTitle, IonSpinner, IonText } from '@ionic/angular/standalone';
+import { IonButton, IonSpinner, IonText } from '@ionic/angular/standalone';
 import { VentasService } from '../../../core/services/ventas.service';
 import { Abono } from '../../../core/models';
 import { EstadoAbonoBadgeComponent } from '../../../shared/components/estado-abono-badge/estado-abono-badge.component';
@@ -11,10 +11,6 @@ import { formatCurrency, formatDate } from '../../../shared/utils/format';
   standalone: true,
   imports: [
     RouterLink,
-    IonCard,
-    IonCardHeader,
-    IonCardTitle,
-    IonCardContent,
     IonButton,
     IonSpinner,
     IonText,

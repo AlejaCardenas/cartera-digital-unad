@@ -14,16 +14,17 @@
 
 ## Historias comprometidas (MVP)
 
-| ID | Historia | Como… | Quiero… | Para… | Prioridad | Sprint planificado |
-|----|----------|-------|---------|-------|-----------|-------------------|
-| HU-A1 | Autenticación | vendedor | iniciar sesión con JWT | acceder al panel | P0 | Sprint 1 |
-| HU-A2 | Alta cliente | vendedor | registrar clientes con validación | llevar cartera | P0 | Sprint 1 |
-| HU-A3 | Consulta clientes | vendedor | listar y ver detalle (solo míos) | atender ventas | P0 | Sprint 1 |
-| HU-A4 | Venta y simulación | vendedor | simular y crear venta a cuotas | formalizar crédito | P0 | Sprint 2 |
-| HU-A5 | Consulta ventas | vendedor | listar ventas y ver saldo | seguimiento | P0 | Sprint 2 |
-| HU-A6 | Plan de cuotas | vendedor | ver cuotas generadas | cobrar a tiempo | P0 | Sprint 2 |
-| HU-A7 | Registrar abonos | vendedor | abonar efectivo/transferencia con reglas | reducir saldo | P0 | Sprint 3 |
-| HU-A8 | Aprobar abonos | administrador | listar y aprobar pendientes | validar transferencias | P0 | Sprint 3 |
+| ID Jira | Alias HU | Historia | Como… | Quiero… | Prioridad | Sprint |
+|---------|----------|----------|-------|---------|-----------|--------|
+| SCRUM-1 | HU-A1 | Inicio de sesión | vendedor/admin | autenticarme en el portal | P0 | Sprint 1 |
+| SCRUM-2 | HU-A2 | Registro de clientes | vendedor | registrar clientes con validación | P0 | Sprint 1 |
+| SCRUM-3 | HU-A3 | Consulta de clientes | vendedor | listar y consultar datos | P0 | Sprint 1 |
+| SCRUM-4 | HU-A4 | Registro de ventas a crédito | vendedor | ingresar valor/cuotas y ver resumen | P0 | Sprint 2 |
+| SCRUM-5 | HU-A5 | Consulta de ventas y saldos | vendedor | ver cliente, venta y saldo | P0 | Sprint 2 |
+| SCRUM-6 | HU-A6 | Consulta de cuotas | vendedor | ver fecha, valor y estado | P0 | Sprint 2 |
+| SCRUM-7 | HU-A7 | Registro de abonos | vendedor | validar monto, confirmar y ver pendiente | P0 | Sprint 3 |
+| SCRUM-8 | — | Historial de abonos | vendedor | ver cliente, fecha, valor y estado | P0 | Sprint 3 |
+| (apoyo) | HU-A8 | Aprobar abonos | administrador | aprobar transferencias pendientes (RN-08) | P1 | Sprint 3 |
 
 ## Criterios de aceptación (resumen)
 

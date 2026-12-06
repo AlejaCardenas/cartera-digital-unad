@@ -1,0 +1,56 @@
+[
+  {
+    "id": "2cfbd77d-daf4-4c2a-a263-8be4c29265f0",
+    "numeroCuota": 1,
+    "fechaVencimiento": "2026-12-20",
+    "valor": 100000.0,
+    "valorPagado": 0.0,
+    "saldoPendiente": 100000.0,
+    "estado": "PENDIENTE"
+  },
+  {
+    "id": "ac25f87d-0a44-4a65-b287-fad5a06547ee",
+    "numeroCuota": 2,
+    "fechaVencimiento": "2027-01-20",
+    "valor": 100000.0,
+    "valorPagado": 0.0,
+    "saldoPendiente": 100000.0,
+    "estado": "PENDIENTE"
+  },
+  {
+    "id": "9f2d3eb5-2195-41d6-95aa-d20e75b6e77b",
+    "numeroCuota": 3,
+    "fechaVencimiento": "2027-02-20",
+    "valor": 100000.0,
+    "valorPagado": 0.0,
+    "saldoPendiente": 100000.0,
+    "estado": "PENDIENTE"
+  },
+  {
+    "id": "f4b4852a-95ca-4884-93d9-6d55fd62598f",
+    "numeroCuota": 4,
+    "fechaVencimiento": "2027-03-20",
+    "valor": 100000.0,
+    "valorPagado": 0.0,
+    "saldoPendiente": 100000.0,
+    "estado": "PENDIENTE"
+  },
+  {
+    "id": "a01c7f45-17c8-4be4-9bfc-84625144fb52",
+    "numeroCuota": 5,
+    "fechaVencimiento": "2027-04-20",
+    "valor": 100000.0,
+    "valorPagado": 0.0,
+    "saldoPendiente": 100000.0,
+    "estado": "PENDIENTE"
+  },
+  {
+    "id": "4f57d679-d39c-4efd-acdc-ad8f80f38343",
+    "numeroCuota": 6,
+    "fechaVencimiento": "2027-05-20",
+    "valor": 100000.0,
+    "valorPagado": 0.0,
+    "saldoPendiente": 100000.0,
+    "estado": "PENDIENTE"
+  }
+]

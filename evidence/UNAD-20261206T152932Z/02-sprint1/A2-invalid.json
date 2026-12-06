@@ -1,0 +1,15 @@
+{
+  "http": 400,
+  "body": {
+    "timestamp": "2026-12-06T15:31:35.039446Z",
+    "status": 400,
+    "code": "VALIDATION_ERROR",
+    "message": "Datos de entrada inválidos",
+    "details": [
+      "nombre: must not be blank",
+      "identificacion: must not be blank",
+      "apellidos: must not be blank",
+      "telefono: must not be blank"
+    ]
+  }
+}

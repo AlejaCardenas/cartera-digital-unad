@@ -15,7 +15,7 @@
   --cdu-success: #2e7d4f;
   --cdu-pending: #d4a017;
   --cdu-error: #c62828;
-  --cdu-background: #f4f7fb;
+  --cdu-background: #eef2f6;
   --cdu-surface: #ffffff;
   --cdu-text: #1b2a3a;
   --cdu-text-muted: #5c6b7a;
@@ -39,15 +39,73 @@
 html,
 body {
   height: 100%;
-  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-family: 'Source Sans 3', 'Segoe UI', sans-serif;
   background: var(--cdu-background);
   color: var(--cdu-text);
 }
 
 .page-padding {
-  padding: 1rem 1rem 2rem;
-  max-width: 960px;
+  padding: 1.25rem 1.25rem 2rem;
+  max-width: 1100px;
   margin: 0 auto;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  background: var(--cdu-surface);
+  border-radius: 12px;
+  border: 1px solid rgba(11, 58, 103, 0.08);
+  box-shadow: 0 6px 18px rgba(11, 58, 103, 0.05);
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.data-table th,
+.data-table td {
+  padding: 0.85rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(11, 58, 103, 0.08);
+  vertical-align: middle;
+}
+
+.data-table th {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--cdu-text-muted);
+  background: #f7fafc;
+}
+
+.data-table tr:last-child td {
+  border-bottom: none;
+}
+
+.data-table .num {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.native-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin: 0.65rem 0 0.9rem;
+  padding: 0 0.15rem;
+  font-size: 0.85rem;
+  color: var(--cdu-text-muted);
+}
+
+.native-field select {
+  border: 1px solid #d5dee8;
+  border-radius: 10px;
+  padding: 0.7rem 0.85rem;
+  font: inherit;
+  color: var(--cdu-text);
+  background: #f8fafc;
 }
 
 .page-header h1 {

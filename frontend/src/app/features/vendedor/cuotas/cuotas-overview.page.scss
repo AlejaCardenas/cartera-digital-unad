@@ -1,0 +1,14 @@
+.center {
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.empty {
+  color: var(--cdu-text-muted);
+}
+
+.saldo {
+  color: var(--cdu-pending);
+  font-weight: 600;
+}

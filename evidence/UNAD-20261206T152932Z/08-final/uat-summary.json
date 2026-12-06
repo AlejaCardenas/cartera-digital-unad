@@ -1,0 +1,20 @@
+{
+  "runId": "UNAD-20261206T152932Z",
+  "apiUat": "PASS",
+  "unitTests": "2/2 PASS",
+  "e2eUi": "PASS",
+  "historias": {
+    "SCRUM-1": "PASS",
+    "SCRUM-2": "PASS",
+    "SCRUM-3": "PASS",
+    "SCRUM-4": "PASS",
+    "SCRUM-5": "PASS",
+    "SCRUM-6": "PASS",
+    "SCRUM-7": "PASS",
+    "SCRUM-8": "PASS"
+  },
+  "portalUrl": "http://127.0.0.1:18200/login",
+  "apiUrl": "http://127.0.0.1:18081",
+  "figmaParity": "parcial-login-menu",
+  "jiraAccess": "blocked-login-required"
+}

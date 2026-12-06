@@ -20,12 +20,24 @@ import {
   homeOutline,
   peopleOutline,
   cartOutline,
+  cardOutline,
+  calendarOutline,
+  cashOutline,
   logOutOutline,
   menuOutline,
 } from 'ionicons/icons';
 import { AuthService } from '../../core/services/auth.service';
 
-addIcons({ homeOutline, peopleOutline, cartOutline, logOutOutline, menuOutline });
+addIcons({
+  homeOutline,
+  peopleOutline,
+  cartOutline,
+  cardOutline,
+  calendarOutline,
+  cashOutline,
+  logOutOutline,
+  menuOutline,
+});
 
 @Component({
   selector: 'app-seller-shell',

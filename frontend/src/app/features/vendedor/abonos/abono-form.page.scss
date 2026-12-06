@@ -1,4 +1,36 @@
-ion-note {
-  display: block;
-  margin: 0.75rem 0;
+.center {
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.saldo-box {
+  background: var(--cdu-surface);
+  border-radius: 12px;
+  border: 1px solid rgba(11, 58, 103, 0.1);
+  padding: 1rem 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.saldo-box p {
+  margin: 0.25rem 0;
+}
+
+.saldo {
+  color: var(--cdu-pending);
+}
+
+.confirm-box {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 12px;
+  background: #eef6fc;
+  border: 1px solid rgba(78, 161, 211, 0.35);
+}
+
+.confirm-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
 }

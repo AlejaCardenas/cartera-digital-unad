@@ -9,13 +9,15 @@
     <ion-card-content>
       <form [formGroup]="form" (ngSubmit)="simular()">
         <ion-list lines="full">
-          <ion-item>
-            <ion-select label="Cliente" labelPlacement="stacked" formControlName="clienteId" interface="popover">
+          <label class="native-field">
+            <span>Cliente</span>
+            <select formControlName="clienteId">
+              <option value="" disabled>Seleccione un cliente</option>
               @for (c of clientes(); track c.id) {
-                <ion-select-option [value]="c.id">{{ c.nombre }} {{ c.apellidos }}</ion-select-option>
+                <option [value]="c.id">{{ c.nombre }} {{ c.apellidos }}</option>
               }
-            </ion-select>
-          </ion-item>
+            </select>
+          </label>
           <ion-item>
             <ion-input label="Descripción" labelPlacement="stacked" formControlName="descripcion"></ion-input>
           </ion-item>
@@ -25,12 +27,13 @@
           <ion-item>
             <ion-input label="Número de cuotas" labelPlacement="stacked" type="number" formControlName="numeroCuotas"></ion-input>
           </ion-item>
-          <ion-item>
-            <ion-select label="Periodicidad" labelPlacement="stacked" formControlName="periodicidad">
-              <ion-select-option value="MENSUAL">Mensual</ion-select-option>
-              <ion-select-option value="QUINCENAL">Quincenal</ion-select-option>
-            </ion-select>
-          </ion-item>
+          <label class="native-field">
+            <span>Periodicidad</span>
+            <select formControlName="periodicidad">
+              <option value="MENSUAL">Mensual</option>
+              <option value="QUINCENAL">Quincenal</option>
+            </select>
+          </label>
           <ion-item>
             <ion-input
               label="Fecha inicio pagos"

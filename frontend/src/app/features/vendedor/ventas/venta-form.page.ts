@@ -10,8 +10,6 @@ import {
   IonInput,
   IonItem,
   IonList,
-  IonSelect,
-  IonSelectOption,
   IonSpinner,
   IonText,
 } from '@ionic/angular/standalone';
@@ -32,8 +30,6 @@ import { formatCurrency, formatDate, todayIso } from '../../../shared/utils/form
     IonList,
     IonItem,
     IonInput,
-    IonSelect,
-    IonSelectOption,
     IonButton,
     IonSpinner,
     IonText,

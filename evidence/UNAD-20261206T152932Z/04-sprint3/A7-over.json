@@ -1,0 +1,10 @@
+{
+  "http": 422,
+  "body": {
+    "timestamp": "2026-12-06T15:31:35.577360Z",
+    "status": 422,
+    "code": "MONTO_EXCEDE_SALDO",
+    "message": "El monto supera el saldo disponible (considerando abonos pendientes)",
+    "details": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "runId": "UNAD-20261206T152932Z",
+  "historias": {
+    "SCRUM-1": "PASS",
+    "SCRUM-2": "PASS",
+    "SCRUM-3": "PASS",
+    "SCRUM-4": "PASS",
+    "SCRUM-5": "PASS",
+    "SCRUM-6": "PASS",
+    "SCRUM-7": "PASS",
+    "SCRUM-8": "PASS",
+    "HU-A1": "PASS",
+    "HU-A2": "PASS",
+    "HU-A3": "PASS",
+    "HU-A4": "PASS",
+    "HU-A5": "PASS",
+    "HU-A6": "PASS",
+    "HU-A7": "PASS",
+    "HU-A8-admin-apoyo": "PASS"
+  },
+  "saldoFinal": 450000.0,
+  "ventaId": "e3874a0b-0317-4cf3-aeb0-e39a0a0f7697",
+  "clienteId": "9d5e8df5-7bcb-4e47-a5c2-2a44d85c8017"
+}

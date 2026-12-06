@@ -237,15 +237,26 @@ def main() -> int:
         body={"email": creds["ADMIN_EMAIL"], "password": creds["ADMIN_PASSWORD"]},
     )
     admin_token = login_a["token"]
+    # SCRUM-8 — historial de abonos del vendedor (cliente, fecha, valor, estado)
+    hist_code, historial = req("GET", "/api/abonos", token=token)
+    write(ev / "04-sprint3" / "A8-historial.json", historial)
+    assert hist_code == 200 and isinstance(historial, list) and len(historial) >= 2, historial
+    sample = next((h for h in historial if h.get("id") == ab2["id"]), historial[0])
+    assert sample.get("clienteNombre"), sample
+    assert sample.get("fecha"), sample
+    assert sample.get("valor") is not None, sample
+    assert sample.get("estado"), sample
+
     _, abonos = req("GET", "/api/admin/abonos", token=admin_token)
-    write(ev / "04-sprint3" / "A8-list.json", abonos)
+    write(ev / "04-sprint3" / "A8-admin-list.json", abonos)
 
     forbid_code, _ = req("GET", "/api/admin/abonos", token=token)
     write(ev / "06-security" / "A8-vendor-forbidden.txt", f"HTTP:{forbid_code}\n")
     assert forbid_code == 403
 
+    # Flujo de apoyo RN-08 (aprobación) para cerrar saldo del escenario canónico
     ap_code, aprobado = req("PATCH", f"/api/admin/abonos/{ab2['id']}/aprobar", token=admin_token)
-    write(ev / "04-sprint3" / "A8-aprobar.json", aprobado)
+    write(ev / "04-sprint3" / "RN08-aprobar.json", aprobado)
     assert ap_code == 200 and aprobado["estado"] == "APROBADO", aprobado
 
     _, final = req("GET", f"/api/ventas/{vid}", token=token)
@@ -258,6 +269,14 @@ def main() -> int:
     summary = {
         "runId": run_id,
         "historias": {
+            "SCRUM-1": "PASS",
+            "SCRUM-2": "PASS",
+            "SCRUM-3": "PASS",
+            "SCRUM-4": "PASS",
+            "SCRUM-5": "PASS",
+            "SCRUM-6": "PASS",
+            "SCRUM-7": "PASS",
+            "SCRUM-8": "PASS",
             "HU-A1": "PASS",
             "HU-A2": "PASS",
             "HU-A3": "PASS",
@@ -265,7 +284,7 @@ def main() -> int:
             "HU-A5": "PASS",
             "HU-A6": "PASS",
             "HU-A7": "PASS",
-            "HU-A8": "PASS",
+            "HU-A8-admin-apoyo": "PASS",
         },
         "saldoFinal": float(final["saldoPendiente"]),
         "ventaId": vid,

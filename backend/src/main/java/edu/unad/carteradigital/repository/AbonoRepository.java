@@ -14,6 +14,10 @@ public interface AbonoRepository extends JpaRepository<Abono, UUID> {
 
     List<Abono> findByVentaIdOrderByRegistradoEnDesc(UUID ventaId);
 
+    List<Abono> findByVendedorIdOrderByRegistradoEnDesc(UUID vendedorId);
+
+    List<Abono> findByVendedorIdAndEstadoOrderByRegistradoEnDesc(UUID vendedorId, EstadoAbono estado);
+
     List<Abono> findAllByOrderByRegistradoEnDesc();
 
     List<Abono> findByEstadoOrderByRegistradoEnDesc(EstadoAbono estado);

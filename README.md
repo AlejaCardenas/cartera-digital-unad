@@ -4,7 +4,7 @@
 
 | Atributo | Valor |
 |----------|--------|
-| **RUN_ID (evidencias vigentes)** | `UNAD-20261205T220856Z` (ver `docs/RUN_ID.txt`) |
+| **RUN_ID (evidencias vigentes)** | `UNAD-20261206T152932Z` (ver `docs/RUN_ID.txt`; previas en `evidence/UNAD-20261205T*`) |
 | **Namespace Java** | `edu.unad.carteradigital` |
 | **Ejecución real del desarrollo** | 2026-12-05 |
 | **Nivel TRL declarado** | 4 — validación de componentes en entorno relevante (prototipo académico) |
@@ -61,16 +61,16 @@ Correos de semilla (públicos): `admin.unad@example.test`, `vendedor.a@example.t
 
 Documento maestro académico: `docs/academic/FINAL_CONSOLIDATED_REPORT.md`.
 
-## Resultado UAT API (corrida vigente)
+## Resultado UAT / SCRUM (corrida vigente)
 
-- **HU-A1 … HU-A8:** PASS
-- Escenario canónico: venta **600 000** COP, **6** cuotas mensuales; abono efectivo **100 000** → saldo **500 000**; transferencia **50 000** pendiente mantiene saldo; aprobación admin → saldo **450 000**; cuotas: 1 PAGADA, 2 PARCIAL 50 000, resto PENDIENTE.
+- **SCRUM-1 … SCRUM-8:** PASS (API + UI)
+- Escenario canónico: venta **600 000** COP, **6** cuotas; efectivo **100 000** → saldo **500 000**; transferencia **50 000** PENDIENTE; aprobación apoyo RN-08 → saldo **450 000**.
 
-Detalle: `docs/testing/TEST_RESULTS.md`.
+Detalle: `docs/testing/UAT_ACCEPTANCE_SCRUM.md`, `docs/academic/REESTRUCTURA_FINAL_REPORT.md`.
 
 ## E2E interfaz
 
-Playwright configurado; capturas en `evidence/.../05-e2e/` **pendientes** en la corrida vigente. Estado: **parcial** (humo de login sin API documentado).
+Playwright PASS; capturas en `evidence/UNAD-20261206T152932Z/05-e2e/` (01–16).
 
 ## Licencia y alcance
 

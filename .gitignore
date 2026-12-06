@@ -24,6 +24,7 @@ frontend/.angular/
 frontend/www/
 frontend/playwright-report/
 frontend/test-results/
+frontend/evidence/
 
 # Logs / temp
 **/*.log
@@ -34,3 +35,6 @@ tmp/
 # Evidence may include large binaries - keep structure, ignore huge dumps if needed
 evidence/**/*.mp4
 .demo-credentials.local
+frontend/evidence/
+frontend/test-results/
+frontend/playwright-report/
