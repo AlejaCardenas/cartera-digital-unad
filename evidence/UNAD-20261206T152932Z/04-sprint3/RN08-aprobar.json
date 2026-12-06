@@ -1,8 +1,8 @@
 {
-  "id": "c40e97e3-bf71-4b2f-9c7e-cb19f22fbbab",
-  "ventaId": "e3874a0b-0317-4cf3-aeb0-e39a0a0f7697",
+  "id": "35ba8bbd-358d-4ca0-bd8d-34209ffbb3c9",
+  "ventaId": "2607b757-729c-4a0e-9012-f14edbe73730",
   "ventaDescripcion": "Televisor 55 demo",
-  "clienteId": "9d5e8df5-7bcb-4e47-a5c2-2a44d85c8017",
+  "clienteId": "8a720b2f-445a-4040-bd44-57355430637b",
   "clienteNombre": "Pedro Ramírez",
   "vendedorId": "d7d94f52-bca7-4d5c-a993-c1cab2cb2c22",
   "vendedorNombre": "Vendedor Ana",
@@ -12,5 +12,5 @@
   "estado": "APROBADO",
   "referencia": "TRX-50",
   "observacion": null,
-  "registradoEn": "2026-12-06T15:31:35.534016Z"
+  "registradoEn": "2026-12-06T15:43:57.954883Z"
 }

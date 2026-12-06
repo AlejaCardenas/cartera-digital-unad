@@ -1,8 +1,19 @@
+.toolbar-filters {
+  margin-bottom: 1rem;
+  max-width: 280px;
+}
+
+.filter-item {
+  background: var(--cdu-surface);
+  border-radius: 10px;
+  border: 1px solid rgba(11, 58, 103, 0.12);
+  padding: 0.65rem 0.85rem;
+}
+
 .actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-top: 0.75rem;
+  gap: 0.35rem;
 }
 
 .empty {

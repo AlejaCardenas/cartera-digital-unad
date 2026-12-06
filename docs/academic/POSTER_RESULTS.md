@@ -1,52 +1,41 @@
-# Contenido para póster académico — Resultados
+# Resultados para póster científico — Cartera Digital UNAD
 
-Material listo para diapositiva / póster físico (texto breve, sin secretos).
+**RUN_ID de capturas:** `UNAD-20261206T152932Z`  
+**Carpeta sugerida de selección:** `evidence/UNAD-20261206T152932Z/09-poster/`
 
----
+## Español
 
-## Título
+**Problema.** Pequeños comerciantes gestionan ventas a crédito de forma manual, con riesgo de errores en clientes, cuotas y abonos.
 
-**Cartera Digital UNAD** — Prototipo TRL4 para gestión de cartera de microcrédito
+**Solución.** Portal web académico TRL 4 que permite a vendedores registrar clientes, ventas a crédito, cuotas y abonos, y a comerciantes/administradores consultar el historial de abonos (HU-A1…HU-A8).
 
-## Problema
+**Método.** Scrum en 3 sprints; prototipo Figma (15 pantallas); implementación Angular + Spring Boot + PostgreSQL; validación UAT API y E2E UI.
 
-Micro-negocios necesitan registrar ventas a cuotas, abonos y validar pagos no inmediatos sin perder trazabilidad del saldo.
+**Resultados.** 8/8 historias PASS. Escenario canónico: venta $600.000 / 6 cuotas; abono efectivo $100.000 → saldo $500.000; transferencia $50.000 PENDIENTE; aprobación → saldo $450.000.
 
-## Solución
+**Conclusión.** Prototipo validado en entorno controlado (TRL 4), alineado a Jira/Fase 3–4.
 
-Monolito **Spring Boot 3.4 + PostgreSQL 16** y SPA **Angular 20 / Ionic 8**, autenticación **JWT**, roles **vendedor** y **administrador**.
+## English
 
-## Metodología
+**Problem.** Micro-merchants manage credit sales manually, risking errors in customers, installments, and payments.
 
-Scrum académico (3 sprints planificados HU-A1…A8); implementación y validación ejecutadas el **2026-12-05**.
+**Solution.** Academic TRL-4 web portal: sellers manage customers, credit sales, installments, and payments; merchant/admin users query payment history (HU-A1…HU-A8).
 
-## Resultados clave (evidenciados)
+**Method.** Three Scrum sprints; Figma prototype (15 screens); Angular + Spring Boot + PostgreSQL; API UAT and UI E2E validation.
 
-- **8/8** historias PASS (UAT API)
-- Flujo financiero: 600k → 500k → 450k con abonos efectivo + transferencia aprobada
-- Aislamiento entre vendedores verificado (404)
-- **RUN_ID:** `UNAD-20261205T220856Z`
+**Results.** 8/8 stories PASS. Canonical scenario: $600,000 sale / 6 installments; $100,000 cash → $500,000 balance; $50,000 transfer PENDING; approval → $450,000.
 
-## Stack
+**Conclusion.** Prototype validated in a controlled environment (TRL 4), aligned with Jira and academic Phases 3–4.
 
-Java 21 · Maven · Flyway · Angular 20 · Playwright · Docker Compose
+## Capturas recomendadas (6)
 
-## Puertos demo
+| Orden póster | Archivo | Motivo |
+|--------------|---------|--------|
+| 1 | `05-e2e/01-login.png` | Acceso / branding portal |
+| 2 | `05-e2e/05-clientes-list.png` | Gestión de clientes |
+| 3 | `05-e2e/06-venta-resumen.png` | Venta a crédito + resumen |
+| 4 | `05-e2e/08-cuotas.png` | Plan de cuotas |
+| 5 | `05-e2e/09-abono-confirm.png` | Registro de abono |
+| 6 | `05-e2e/15-admin-abonos.png` | Historial admin (HU-A8) |
 
-API `18081` · UI `18200` · DB `15433` (localhost)
-
-## Identidad visual
-
-Provisional — azul institucional `#0b3a67` / acento `#4ea1d3` (CSS, sin validación Figma)
-
-## Limitaciones
-
-Prototipo educativo; E2E UI con capturas pendientes; sin pasarela de pagos real.
-
-## QR / enlace sugerido
-
-Repositorio local del estudiante + `docs/academic/FINAL_CONSOLIDATED_REPORT.md`
-
-## Línea de cierre
-
-*Validación de componentes en entorno de laboratorio — TRL4 alcanzado en capa de negocio API.*
+Alternativas de respaldo: `02-login-error.png`, `12-historial-abonos.png`, `13-saldo-500000.png`.

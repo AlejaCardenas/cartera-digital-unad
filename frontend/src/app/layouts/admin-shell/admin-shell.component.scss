@@ -1,15 +1,37 @@
 .menu-panel {
-  --background: var(--cdu-surface);
+  --background: #0b3a67;
+  --color: #f5f8fc;
+  color: #f5f8fc;
 }
 
 .user-greeting {
-  padding: 1rem 1.1rem 0.25rem;
+  padding: 1rem 1.1rem 0.15rem;
   margin: 0;
-  color: var(--cdu-text-muted);
+  color: #d7e6f5;
+  font-size: 0.9rem;
+}
+
+.menu-meta {
+  margin: 0 0 0.5rem;
+  padding: 0 1.1rem;
+  font-size: 0.75rem;
+  color: rgba(245, 248, 252, 0.65);
+}
+
+.menu-panel ion-item {
+  --background: transparent;
+  --color: #f5f8fc;
+  --padding-start: 1rem;
+  margin: 0.15rem 0.5rem;
+  border-radius: 10px;
+}
+
+.menu-panel ion-icon {
+  color: #b9d4ea;
 }
 
 ion-item.active {
-  --background: rgba(78, 161, 211, 0.15);
+  --background: rgba(78, 161, 211, 0.28);
   font-weight: 600;
 }
 

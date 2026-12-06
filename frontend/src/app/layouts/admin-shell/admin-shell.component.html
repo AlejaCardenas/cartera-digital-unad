@@ -2,13 +2,14 @@
   <ion-menu contentId="admin-content" menuId="admin-menu" type="overlay">
     <ion-header>
       <ion-toolbar color="primary">
-        <ion-title>Admin UNAD</ion-title>
+        <ion-title>CARTERA DIGITAL</ion-title>
       </ion-toolbar>
     </ion-header>
     <ion-content class="menu-panel">
       <p class="user-greeting">{{ user()?.nombre }}</p>
+      <p class="menu-meta">UNAD · Comerciante / Administrador</p>
       <ion-list lines="none">
-        <ion-item button detail="false" routerLink="/admin" routerLinkActive="active" (click)="cerrarMenu()">
+        <ion-item button detail="false" routerLink="/admin" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" (click)="cerrarMenu()">
           <ion-icon name="home-outline" slot="start"></ion-icon>
           <ion-label>Inicio</ion-label>
         </ion-item>
@@ -20,7 +21,7 @@
           (click)="cerrarMenu()"
         >
           <ion-icon name="cash-outline" slot="start"></ion-icon>
-          <ion-label>Abonos</ion-label>
+          <ion-label>Historial de abonos</ion-label>
         </ion-item>
         <ion-item button detail="false" (click)="logout()">
           <ion-icon name="log-out-outline" slot="start"></ion-icon>
@@ -34,7 +35,7 @@
     <ion-header>
       <ion-toolbar>
         <ion-menu-button slot="start" menu="admin-menu"></ion-menu-button>
-        <ion-title>Administración</ion-title>
+        <ion-title>Área comerciante</ion-title>
       </ion-toolbar>
     </ion-header>
     <ion-content class="page-content">

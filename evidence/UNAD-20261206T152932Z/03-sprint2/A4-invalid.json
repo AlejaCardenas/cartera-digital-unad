@@ -1,13 +1,13 @@
 {
   "http": 400,
   "body": {
-    "timestamp": "2026-12-06T15:31:35.368369Z",
+    "timestamp": "2026-12-06T15:43:57.873771Z",
     "status": 400,
     "code": "VALIDATION_ERROR",
     "message": "Datos de entrada inválidos",
     "details": [
-      "valorTotal: must be greater than or equal to 0.01",
-      "numeroCuotas: must be greater than or equal to 1"
+      "numeroCuotas: must be greater than or equal to 1",
+      "valorTotal: must be greater than or equal to 0.01"
     ]
   }
 }

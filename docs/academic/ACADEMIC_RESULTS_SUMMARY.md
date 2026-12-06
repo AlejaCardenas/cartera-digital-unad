@@ -1,38 +1,11 @@
-# Resumen de resultados académicos
+# Resumen de resultados / Results summary
 
-**Proyecto:** Cartera Digital UNAD (prototipo independiente TRL4)  
-**RUN_ID:** `UNAD-20261205T220856Z`  
-**Ejecución:** 2026-12-05
+**Proyecto:** Cartera Digital UNAD · **TRL:** 4 · **RUN_ID:** `UNAD-20261206T152932Z`
 
-## Objetivo cumplido
+## Español
 
-Demostrar un sistema funcional de cartera de ventas a crédito con roles vendedor y administrador, validado mediante pruebas automatizadas sobre API REST y PostgreSQL.
+Se cerró la validación académica del portal web sobre el proyecto existente. Las ocho historias HU-A1…HU-A8 (SCRUM-1…8) cumplen criterios de aceptación con pruebas API y E2E. Según Fase 4, HU-A8 es consulta de historial para **Comerciante/Administrador** y está disponible en `/admin/abonos` (cliente, fecha, valor, estado). El escenario financiero de referencia cierra en saldo $450.000. Evidencias en `evidence/UNAD-20261206T152932Z/` (17 capturas E2E). Portal local: `http://127.0.0.1:18200/login`.
 
-## Resultados cuantitativos
+## English
 
-| Métrica | Valor |
-|---------|--------|
-| Historias de usuario MVP | 8 |
-| UAT API PASS | **8/8 (100%)** |
-| Tests unitarios backend | 2/2 PASS |
-| Casos seguridad automatizados | 3/3 PASS |
-| Capturas E2E en evidencia | 0 (pendiente) |
-
-## Resultado funcional canónico
-
-Venta **600 000** en **6** cuotas → abono efectivo **100 000** (saldo **500 000**) → transferencia **50 000** pendiente (saldo sin cambio) → aprobación admin → saldo **450 000**; cuotas: **1 PAGADA**, **2 PARCIAL 50 000**, **3–6 PENDIENTE**.
-
-## Artefactos entregables
-
-- Código backend `edu.unad.carteradigital` y frontend Angular/Ionic
-- Documentación en `docs/` (arquitectura, requisitos, pruebas, informes)
-- Evidencias en `evidence/UNAD-20261205T220856Z/`
-- Scripts: `start-*.sh`, `run-api-uat.py`
-
-## Delimitación
-
-No es producto comercial Cartera Digital; no se reutiliza su documentación ni contenido.
-
-## Veredicto sugerido para calificación técnica
-
-**Satisfactorio / Aprobado** en núcleo API y trazabilidad Scrum académica, con **recomendación** de completar evidencia E2E UI para excelencia en presentación.
+Academic validation of the existing web portal is complete. All eight user stories HU-A1…HU-A8 (SCRUM-1…8) pass acceptance criteria via API and E2E tests. Per Phase 4, HU-A8 is payment-history consultation for the **Merchant/Administrator** role at `/admin/abonos` (customer, date, amount, status). The reference financial scenario ends at a $450,000 outstanding balance. Evidence lives in `evidence/UNAD-20261206T152932Z/` (17 E2E screenshots). Local portal: `http://127.0.0.1:18200/login`.

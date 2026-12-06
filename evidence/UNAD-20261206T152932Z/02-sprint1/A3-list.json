@@ -42,5 +42,27 @@
     "correo": "pedro.ramirez@example.test",
     "direccion": "Calle Falsa 123",
     "registradoEn": "2026-12-06T15:31:34.989331Z"
+  },
+  {
+    "id": "5559cd93-3c58-4653-b462-dc5d69bbe37c",
+    "identificacion": "92612067333",
+    "nombre": "Pedro",
+    "apellidos": "Ramírez",
+    "nombreCompleto": "Pedro Ramírez",
+    "telefono": "3009998877",
+    "correo": "pedro.ramirez@example.test",
+    "direccion": "Calle Falsa 123",
+    "registradoEn": "2026-12-06T15:43:23.263372Z"
+  },
+  {
+    "id": "8a720b2f-445a-4040-bd44-57355430637b",
+    "identificacion": "92612067669",
+    "nombre": "Pedro",
+    "apellidos": "Ramírez",
+    "nombreCompleto": "Pedro Ramírez",
+    "telefono": "3009998877",
+    "correo": "pedro.ramirez@example.test",
+    "direccion": "Calle Falsa 123",
+    "registradoEn": "2026-12-06T15:43:57.680670Z"
   }
 ]

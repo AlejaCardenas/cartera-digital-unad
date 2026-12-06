@@ -23,8 +23,8 @@
 | SCRUM-5 | HU-A5 | Consulta de ventas y saldos | vendedor | ver cliente, venta y saldo | P0 | Sprint 2 |
 | SCRUM-6 | HU-A6 | Consulta de cuotas | vendedor | ver fecha, valor y estado | P0 | Sprint 2 |
 | SCRUM-7 | HU-A7 | Registro de abonos | vendedor | validar monto, confirmar y ver pendiente | P0 | Sprint 3 |
-| SCRUM-8 | — | Historial de abonos | vendedor | ver cliente, fecha, valor y estado | P0 | Sprint 3 |
-| (apoyo) | HU-A8 | Aprobar abonos | administrador | aprobar transferencias pendientes (RN-08) | P1 | Sprint 3 |
+| SCRUM-8 | HU-A8 | Historial de abonos | comerciante/administrador | ver cliente, fecha, valor y estado | P0 | Sprint 3 |
+| (apoyo) | RN-08 | Aprobar transferencias pendientes | administrador | cerrar ciclo de abonos PENDIENTE | P1 | Sprint 3 |
 
 ## Criterios de aceptación (resumen)
 

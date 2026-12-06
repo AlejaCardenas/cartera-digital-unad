@@ -1,8 +1,5 @@
 {
   "runId": "UNAD-20261206T152932Z",
-  "apiUat": "PASS",
-  "unitTests": "2/2 PASS",
-  "e2eUi": "PASS",
   "historias": {
     "SCRUM-1": "PASS",
     "SCRUM-2": "PASS",
@@ -11,10 +8,25 @@
     "SCRUM-5": "PASS",
     "SCRUM-6": "PASS",
     "SCRUM-7": "PASS",
-    "SCRUM-8": "PASS"
+    "SCRUM-8": "PASS",
+    "HU-A1": "PASS",
+    "HU-A2": "PASS",
+    "HU-A3": "PASS",
+    "HU-A4": "PASS",
+    "HU-A5": "PASS",
+    "HU-A6": "PASS",
+    "HU-A7": "PASS",
+    "HU-A8-admin-apoyo": "PASS"
   },
-  "portalUrl": "http://127.0.0.1:18200/login",
-  "apiUrl": "http://127.0.0.1:18081",
-  "figmaParity": "parcial-login-menu",
-  "jiraAccess": "blocked-login-required"
+  "saldoFinal": 450000.0,
+  "ventaId": "2607b757-729c-4a0e-9012-f14edbe73730",
+  "clienteId": "8a720b2f-445a-4040-bd44-57355430637b",
+  "e2eUi": "PASS",
+  "capturasE2e": 17,
+  "capturasPoster": 6,
+  "scrum8Rol": "COMERCIANTE_ADMINISTRADOR",
+  "faseDocs": [
+    "F3_202337121_46.pdf",
+    "F4_46.pdf"
+  ]
 }

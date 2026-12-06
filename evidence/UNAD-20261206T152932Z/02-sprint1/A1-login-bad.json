@@ -1,7 +1,7 @@
 {
   "http": 401,
   "body": {
-    "timestamp": "2026-12-06T15:31:34.732542Z",
+    "timestamp": "2026-12-06T15:43:57.562367Z",
     "status": 401,
     "code": "INVALID_CREDENTIALS",
     "message": "Credenciales incorrectas",

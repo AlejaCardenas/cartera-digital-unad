@@ -110,8 +110,16 @@ test.describe('Demo integral académica', () => {
     await page.evaluate(() => localStorage.clear());
     await login(page, adminEmail, adminPassword);
     await page.waitForURL(/\/admin/, { timeout: 15000 });
+    await expect(page.getByRole('heading', { name: /comerciante|administrador/i })).toBeVisible({
+      timeout: 10000,
+    });
     await shot(page, '14-admin-dashboard.png');
     await page.goto(`${base}/admin/abonos`);
+    await expect(page.getByRole('heading', { name: /Historial de abonos/i })).toBeVisible();
+    await expect(page.locator('table.data-table th', { hasText: 'Cliente' })).toBeVisible();
+    await expect(page.locator('table.data-table th', { hasText: 'Fecha' })).toBeVisible();
+    await expect(page.locator('table.data-table th', { hasText: 'Valor' })).toBeVisible();
+    await expect(page.locator('table.data-table th', { hasText: 'Estado' })).toBeVisible();
     await shot(page, '15-admin-abonos.png');
     const aprobar = page.getByRole('button', { name: /Aprobar/i }).first();
     if (await aprobar.count()) {

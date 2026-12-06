@@ -237,18 +237,20 @@ def main() -> int:
         body={"email": creds["ADMIN_EMAIL"], "password": creds["ADMIN_PASSWORD"]},
     )
     admin_token = login_a["token"]
-    # SCRUM-8 — historial de abonos del vendedor (cliente, fecha, valor, estado)
+    # Historial operativo del vendedor (apoyo; no es el criterio HU-A8 de Fase 4)
     hist_code, historial = req("GET", "/api/abonos", token=token)
-    write(ev / "04-sprint3" / "A8-historial.json", historial)
+    write(ev / "04-sprint3" / "A8-vendedor-historial.json", historial)
     assert hist_code == 200 and isinstance(historial, list) and len(historial) >= 2, historial
-    sample = next((h for h in historial if h.get("id") == ab2["id"]), historial[0])
+
+    # SCRUM-8 / HU-A8 — historial para Comerciante/Administrador (cliente, fecha, valor, estado)
+    _, abonos = req("GET", "/api/admin/abonos", token=admin_token)
+    write(ev / "04-sprint3" / "A8-admin-list.json", abonos)
+    assert isinstance(abonos, list) and len(abonos) >= 2, abonos
+    sample = next((h for h in abonos if h.get("id") == ab2["id"]), abonos[0])
     assert sample.get("clienteNombre"), sample
     assert sample.get("fecha"), sample
     assert sample.get("valor") is not None, sample
     assert sample.get("estado"), sample
-
-    _, abonos = req("GET", "/api/admin/abonos", token=admin_token)
-    write(ev / "04-sprint3" / "A8-admin-list.json", abonos)
 
     forbid_code, _ = req("GET", "/api/admin/abonos", token=token)
     write(ev / "06-security" / "A8-vendor-forbidden.txt", f"HTTP:{forbid_code}\n")

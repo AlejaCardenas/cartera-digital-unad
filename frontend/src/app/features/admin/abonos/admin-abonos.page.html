@@ -1,37 +1,74 @@
 <div class="page-padding">
   <header class="page-header">
-    <h1>Gestión de abonos</h1>
-    <p>Apruebe o rechace abonos pendientes de transferencia/Nequi</p>
+    <h1>Historial de abonos</h1>
+    <p>
+      Consulta para Comerciante/Administrador: cliente, fecha, valor y estado (SCRUM-8 / HU-A8).
+    </p>
   </header>
+
+  <div class="toolbar-filters">
+    <label class="native-field filter-item">
+      <span>Filtrar por estado</span>
+      <select [ngModel]="filtroEstado()" (ngModelChange)="onFiltroChange($event)">
+        <option value="">Todos</option>
+        <option value="APROBADO">Aprobado</option>
+        <option value="PENDIENTE">Pendiente</option>
+        <option value="RECHAZADO">Rechazado</option>
+      </select>
+    </label>
+  </div>
 
   @if (loading()) {
     <div class="center"><ion-spinner></ion-spinner></div>
   } @else if (error()) {
-    <ion-text color="danger">{{ error() }}</ion-text>
+    <ion-text color="danger"><p>{{ error() }}</p></ion-text>
   } @else if (abonos().length === 0) {
-    <p class="empty">No hay abonos en el sistema.</p>
+    <p class="empty">No hay abonos registrados.</p>
   } @else {
-    @for (a of abonos(); track a.id) {
-      <ion-card>
-        <ion-card-header>
-          <ion-card-title>{{ formatCurrency(a.valor) }} — {{ a.medioPago }}</ion-card-title>
-        </ion-card-header>
-        <ion-card-content>
-          <p><strong>Vendedor:</strong> {{ a.vendedorNombre || '—' }}</p>
-          <p><strong>Cliente:</strong> {{ a.clienteNombre || '—' }}</p>
-          <p><strong>Venta:</strong> {{ a.ventaDescripcion || a.ventaId }}</p>
-          <p>{{ formatDate(a.fecha) }}</p>
-          <app-estado-abono-badge [estado]="a.estado"></app-estado-abono-badge>
-          @if (a.estado === 'PENDIENTE') {
-            <div class="actions">
-              <ion-button color="success" (click)="aprobar(a.id)" [disabled]="actionId() === a.id">Aprobar</ion-button>
-              <ion-button color="danger" fill="outline" (click)="rechazar(a.id)" [disabled]="actionId() === a.id">
-                Rechazar
-              </ion-button>
-            </div>
+    <div class="table-wrap" role="region" aria-label="Historial de abonos administrador">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Cliente</th>
+            <th>Fecha</th>
+            <th>Valor</th>
+            <th>Estado</th>
+            <th>Medio</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (a of abonos(); track a.id) {
+            <tr>
+              <td>{{ a.clienteNombre || '—' }}</td>
+              <td>{{ formatDate(a.fecha) }}</td>
+              <td class="num">{{ formatCurrency(a.valor) }}</td>
+              <td><app-estado-abono-badge [estado]="a.estado"></app-estado-abono-badge></td>
+              <td>{{ a.medioPago }}</td>
+              <td>
+                @if (a.estado === 'PENDIENTE') {
+                  <div class="actions">
+                    <ion-button size="small" color="success" (click)="aprobar(a.id)" [disabled]="actionId() === a.id">
+                      Aprobar
+                    </ion-button>
+                    <ion-button
+                      size="small"
+                      color="danger"
+                      fill="outline"
+                      (click)="rechazar(a.id)"
+                      [disabled]="actionId() === a.id"
+                    >
+                      Rechazar
+                    </ion-button>
+                  </div>
+                } @else {
+                  —
+                }
+              </td>
+            </tr>
           }
-        </ion-card-content>
-      </ion-card>
-    }
+        </tbody>
+      </table>
+    </div>
   }
 </div>
