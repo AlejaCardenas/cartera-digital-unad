@@ -16,6 +16,7 @@
 
 ## Nota sobre la gestión en Jira
 
-Las ocho historias están implementadas y validadas en el prototipo. El cierre administrativo formal de los **sprints 2 y 3** en Jira quedó pendiente; no se afirma que esos sprints hayan sido cerrados formalmente en la herramienta.
+Las ocho historias están **finalizadas** en Jira e implementadas en el prototipo (**34 puntos de historia**). Los **sprints 2 y 3** quedaron **pendientes de cierre administrativo**.
 
+Evidencias: [`evidencias/07-gestion-scrum/`](../evidencias/07-gestion-scrum/).  
 Tablero: https://unadproyectocarteradigital.atlassian.net
