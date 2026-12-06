@@ -56,13 +56,13 @@ Corrida de referencia: `UNAD-20261206T152932Z`.
 
 ## Capturas representativas
 
-![Inicio de sesión](evidencias/01-inicio-sesion/01-acceso-correcto.png)
+![Inicio de sesión](evidencias/09-poster/01-inicio-sesion.png)
 
-![Listado de clientes](evidencias/02-clientes/02-consulta-listado-clientes.png)
+![Listado de clientes](evidencias/09-poster/02-listado-clientes.png)
 
-![Historial de abonos (administrador)](evidencias/06-historial-administrador/02-historial-abonos.png)
+![Historial de abonos (administrador)](evidencias/09-poster/06-historial-administrador.png)
 
-Más capturas por historia: [`evidencias/README.md`](evidencias/README.md)
+Selección para póster: [`evidencias/09-poster/`](evidencias/09-poster/). Índice completo: [`evidencias/README.md`](evidencias/README.md)
 
 ## Enlaces
 

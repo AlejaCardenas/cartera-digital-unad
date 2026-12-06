@@ -5,3 +5,5 @@ Resultado: SCRUM-1…SCRUM-8 PASS (API + UI)
 Saldo canónico final UAT: 450000
 Artefactos técnicos completos (JSON API, logs, corridas preliminares):
   respaldo externo evidence-technical-20261206T211733Z
+
+Capturas visuales actualizadas (póster Fase 5): commit posterior; respaldo evidencias-visuales-pre-poster-20261206T215738Z
