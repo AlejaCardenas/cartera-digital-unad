@@ -121,6 +121,25 @@ cat >"$ROOT/infrastructure/tunnel/public-url.txt" <<EOF
 ${PUBLIC_URL}
 EOF
 
+# Credenciales solo desde archivo local gitignored (no hardcodear secretos de demo expuesta)
+CREDS_FILE="$ROOT/.demo-credentials.local"
+VENDOR_EMAIL="vendedor.a@example.test"
+ADMIN_EMAIL="admin.unad@example.test"
+VENDOR_PASS="(definir en .demo-credentials.local)"
+ADMIN_PASS="(definir en .demo-credentials.local)"
+if [[ -f "$CREDS_FILE" ]]; then
+  # shellcheck disable=SC1090
+  set -a
+  # shell-style KEY='value' lines
+  # shellcheck source=/dev/null
+  source <(sed -E "s/^([A-Z0-9_]+)='(.*)'$/\\1=\"\\2\"/" "$CREDS_FILE")
+  set +a
+  VENDOR_EMAIL="${VENDOR_A_EMAIL:-$VENDOR_EMAIL}"
+  ADMIN_EMAIL="${ADMIN_EMAIL:-$ADMIN_EMAIL}"
+  VENDOR_PASS="${VENDOR_A_PASSWORD:-$VENDOR_PASS}"
+  ADMIN_PASS="${ADMIN_PASSWORD:-$ADMIN_PASS}"
+fi
+
 cat >"$ROOT/infrastructure/tunnel/DEMO_PUBLIC.md" <<EOF
 # Acceso público temporal — Cartera Digital UNAD
 
@@ -130,10 +149,10 @@ cat >"$ROOT/infrastructure/tunnel/DEMO_PUBLIC.md" <<EOF
 
 | Rol | Correo | Contraseña |
 |-----|--------|------------|
-| Vendedor | \`vendedor.a@example.test\` | \`***REDACTED-DEMO-PASSWORD***\` |
-| Comerciante/Administrador | \`admin.unad@example.test\` | \`***REDACTED-DEMO-PASSWORD***\` |
+| Vendedor | \`${VENDOR_EMAIL}\` | \`${VENDOR_PASS}\` |
+| Comerciante/Administrador | \`${ADMIN_EMAIL}\` | \`${ADMIN_PASS}\` |
 
-Solo datos de prueba académica. No usar en producción.
+Solo datos de prueba académica. No usar en producción. El archivo DEMO_PUBLIC.md es local/gitignored.
 
 ## Qué queda expuesto
 
