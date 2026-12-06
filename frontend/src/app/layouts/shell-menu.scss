@@ -1,0 +1,104 @@
+/* Menú lateral académico — contraste fijo sobre azul oscuro UNAD */
+$cdu-menu-bg: #0b3a67;
+$cdu-menu-bg-hover: #134a7a;
+$cdu-menu-bg-active: #1a5f96;
+$cdu-menu-bg-focus: #165687;
+$cdu-menu-text: #f5f8fc;
+$cdu-menu-muted: #b9d4ea;
+
+.menu-panel {
+  --background: #{$cdu-menu-bg};
+  --ion-background-color: #{$cdu-menu-bg};
+  --ion-item-background: #{$cdu-menu-bg};
+  --ion-text-color: #{$cdu-menu-text};
+  --color: #{$cdu-menu-text};
+  background: $cdu-menu-bg;
+  color: $cdu-menu-text;
+}
+
+.menu-panel ion-list {
+  background: $cdu-menu-bg;
+  padding: 0.35rem 0 0.75rem;
+}
+
+.user-greeting {
+  padding: 1rem 1.1rem 0.15rem;
+  margin: 0;
+  color: #d7e6f5;
+  font-size: 0.9rem;
+}
+
+.menu-meta {
+  margin: 0 0 0.5rem;
+  padding: 0 1.1rem;
+  font-size: 0.75rem;
+  color: rgba(245, 248, 252, 0.65);
+}
+
+.menu-panel ion-item {
+  --background: #{$cdu-menu-bg};
+  --background-hover: #{$cdu-menu-bg-hover};
+  --background-activated: #{$cdu-menu-bg-active};
+  --background-focused: #{$cdu-menu-bg-focus};
+  --color: #{$cdu-menu-text};
+  --color-hover: #ffffff;
+  --color-activated: #ffffff;
+  --color-focused: #ffffff;
+  --border-color: transparent;
+  --ripple-color: rgba(255, 255, 255, 0.22);
+  --detail-icon-color: #{$cdu-menu-muted};
+  --padding-start: 1rem;
+  --inner-padding-end: 0.75rem;
+  margin: 0.15rem 0.5rem;
+  border-radius: 10px;
+  color: $cdu-menu-text;
+  font-weight: 500;
+}
+
+.menu-panel ion-item::part(native) {
+  background: $cdu-menu-bg !important;
+  color: $cdu-menu-text !important;
+  border-radius: 10px;
+}
+
+.menu-panel ion-item:hover::part(native),
+.menu-panel ion-item.ion-activated::part(native) {
+  background: $cdu-menu-bg-hover !important;
+  color: #ffffff !important;
+}
+
+.menu-panel ion-item.active::part(native) {
+  background: $cdu-menu-bg-active !important;
+  color: #ffffff !important;
+}
+
+.menu-panel ion-item ion-label {
+  color: inherit !important;
+  opacity: 1;
+}
+
+.menu-panel ion-item ion-icon {
+  color: $cdu-menu-muted;
+}
+
+.menu-panel ion-item.active {
+  --background: #{$cdu-menu-bg-active};
+  --background-hover: #{$cdu-menu-bg-active};
+  --background-activated: #{$cdu-menu-bg-active};
+  --background-focused: #{$cdu-menu-bg-active};
+  --color: #ffffff;
+  font-weight: 600;
+}
+
+.menu-panel ion-item.active ion-icon {
+  color: #ffffff;
+}
+
+.menu-panel ion-item:focus-visible {
+  outline: 2px solid #4ea1d3;
+  outline-offset: 1px;
+}
+
+.page-content {
+  --background: var(--cdu-background);
+}

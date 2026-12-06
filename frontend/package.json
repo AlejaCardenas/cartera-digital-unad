@@ -4,6 +4,7 @@
   "scripts": {
     "ng": "ng",
     "start": "ng serve --host 127.0.0.1 --port 18200",
+    "start:tunnel": "ng serve --configuration=tunnel --host 127.0.0.1 --port 18200 --allowed-hosts",
     "e2e": "playwright test",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",

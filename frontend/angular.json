@@ -59,6 +59,17 @@
                   "with": "src/environments/environment.development.ts"
                 }
               ]
+            },
+            "tunnel": {
+              "optimization": false,
+              "extractLicenses": false,
+              "sourceMap": true,
+              "fileReplacements": [
+                {
+                  "replace": "src/environments/environment.ts",
+                  "with": "src/environments/environment.tunnel.ts"
+                }
+              ]
             }
           },
           "defaultConfiguration": "production"
@@ -71,6 +82,11 @@
             },
             "development": {
               "buildTarget": "cartera-app:build:development"
+            },
+            "tunnel": {
+              "buildTarget": "cartera-app:build:tunnel",
+              "proxyConfig": "proxy.conf.json",
+              "allowedHosts": true
             }
           },
           "defaultConfiguration": "development"

@@ -134,3 +134,68 @@ ion-button {
 .stat-card {
   height: 100%;
 }
+
+/* Refuerzo global: menú lateral (evita gris claro + texto claro de Ionic) */
+ion-menu {
+  --background: #0b3a67;
+}
+
+ion-menu ion-content.menu-panel {
+  --background: #0b3a67;
+  --ion-background-color: #0b3a67;
+  --ion-item-background: #0b3a67;
+  --ion-text-color: #f5f8fc;
+  --ion-color-step-50: #0b3a67;
+  --ion-color-step-100: #0b3a67;
+  --ion-color-step-150: #134a7a;
+}
+
+ion-menu ion-content.menu-panel ion-list {
+  background: #0b3a67 !important;
+  --ion-item-background: #0b3a67;
+}
+
+ion-menu ion-content.menu-panel ion-item {
+  --background: #0b3a67;
+  --background-hover: #134a7a;
+  --background-activated: #1a5f96;
+  --background-focused: #165687;
+  --color: #f5f8fc;
+  --border-color: transparent;
+  --ripple-color: rgba(255, 255, 255, 0.2);
+}
+
+ion-menu ion-content.menu-panel ion-item::part(native) {
+  background: #0b3a67 !important;
+  color: #f5f8fc !important;
+  border-radius: 10px;
+}
+
+ion-menu ion-content.menu-panel ion-item:hover::part(native),
+ion-menu ion-content.menu-panel ion-item.ion-activated::part(native) {
+  background: #134a7a !important;
+  color: #ffffff !important;
+}
+
+ion-menu ion-content.menu-panel ion-item:focus-visible::part(native) {
+  background: #165687 !important;
+  box-shadow: inset 0 0 0 2px #4ea1d3;
+}
+
+ion-menu ion-content.menu-panel ion-item.active {
+  --background: #1a5f96;
+  --color: #ffffff;
+}
+
+ion-menu ion-content.menu-panel ion-item.active::part(native) {
+  background: #1a5f96 !important;
+  color: #ffffff !important;
+}
+
+ion-menu ion-content.menu-panel ion-item ion-icon {
+  color: #b9d4ea;
+}
+
+ion-menu ion-content.menu-panel ion-item.active ion-icon {
+  color: #ffffff;
+}
