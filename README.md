@@ -111,7 +111,15 @@ Runbook: [`docs/academic/ENVIRONMENT_RUNBOOK.md`](docs/academic/ENVIRONMENT_RUNB
 
 ### 8.3 Credenciales de demostración (ficticias)
 
-Tras el primer arranque con base vacía, `DemoDataLoader` siembra usuarios con dominio `@example.test`. Las contraseñas de práctica se definen en ese componente de bootstrap académico y se copian **solo en local** a `.demo-credentials.local` (gitignored) para UAT/E2E.
+Tras el primer arranque con base vacía, `DemoDataLoader` siembra usuarios con dominio `@example.test`. Las **contraseñas** se configuran solo por variables de entorno (nunca se publican valores de demos expuestas):
+
+```bash
+APP_SEED_ADMIN_PASSWORD=...
+APP_SEED_VENDOR_A_PASSWORD=...
+APP_SEED_VENDOR_B_PASSWORD=...
+```
+
+Para UAT/E2E, copie correos y contraseñas locales a `.demo-credentials.local` (gitignored).
 
 Correos públicos de semilla:
 

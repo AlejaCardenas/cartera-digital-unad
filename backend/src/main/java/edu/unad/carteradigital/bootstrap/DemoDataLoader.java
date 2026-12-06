@@ -22,6 +22,9 @@ public class DemoDataLoader implements CommandLineRunner {
     private static final Logger log = LoggerFactory.getLogger(DemoDataLoader.class);
 
     private final boolean enabled;
+    private final String adminPassword;
+    private final String vendorAPassword;
+    private final String vendorBPassword;
     private final UsuarioRepository usuarioRepository;
     private final ClienteRepository clienteRepository;
     private final VentaRepository ventaRepository;
@@ -30,12 +33,18 @@ public class DemoDataLoader implements CommandLineRunner {
 
     public DemoDataLoader(
             @Value("${app.seed.enabled:true}") boolean enabled,
+            @Value("${app.seed.admin-password:change-me-academic-admin}") String adminPassword,
+            @Value("${app.seed.vendor-a-password:change-me-academic-vendor-a}") String vendorAPassword,
+            @Value("${app.seed.vendor-b-password:change-me-academic-vendor-b}") String vendorBPassword,
             UsuarioRepository usuarioRepository,
             ClienteRepository clienteRepository,
             VentaRepository ventaRepository,
             PasswordEncoder passwordEncoder,
             CuotaCalculator cuotaCalculator) {
         this.enabled = enabled;
+        this.adminPassword = adminPassword;
+        this.vendorAPassword = vendorAPassword;
+        this.vendorBPassword = vendorBPassword;
         this.usuarioRepository = usuarioRepository;
         this.clienteRepository = clienteRepository;
         this.ventaRepository = ventaRepository;
@@ -51,9 +60,9 @@ public class DemoDataLoader implements CommandLineRunner {
         }
         log.info("Cargando datos de demostración académica UNAD...");
 
-        Usuario admin = user("Administrador UNAD", "admin.unad@example.test", "***REDACTED-DEMO-PASSWORD***", Rol.ADMINISTRADOR);
-        Usuario va = user("Vendedor Ana", "vendedor.a@example.test", "***REDACTED-DEMO-PASSWORD***", Rol.VENDEDOR);
-        Usuario vb = user("Vendedor Bruno", "vendedor.b@example.test", "***REDACTED-DEMO-PASSWORD***", Rol.VENDEDOR);
+        Usuario admin = user("Administrador UNAD", "admin.unad@example.test", adminPassword, Rol.ADMINISTRADOR);
+        Usuario va = user("Vendedor Ana", "vendedor.a@example.test", vendorAPassword, Rol.VENDEDOR);
+        Usuario vb = user("Vendedor Bruno", "vendedor.b@example.test", vendorBPassword, Rol.VENDEDOR);
         usuarioRepository.saveAll(List.of(admin, va, vb));
 
         Cliente c1 = cliente(va, "1001001001", "Laura", "Pérez", "3001112233", "laura.perez@example.test", "Calle 10 #5-20");
