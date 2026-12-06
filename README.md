@@ -52,7 +52,7 @@ Corrida de referencia: `UNAD-20261206T152932Z`.
 - Validación TRL 4: [`docs/validacion-trl4.md`](docs/validacion-trl4.md)  
 - Guía de demostración: [`docs/guia-demostracion.md`](docs/guia-demostracion.md)
 
-> Las historias están finalizadas en el prototipo. El cierre administrativo formal de los sprints 2 y 3 en Jira quedó pendiente.
+> Las ocho historias están finalizadas (34 puntos de historia). Los sprints 2 y 3 quedaron pendientes de cierre administrativo en Jira.
 
 ## Capturas representativas
 
