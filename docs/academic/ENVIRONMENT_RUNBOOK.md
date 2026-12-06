@@ -42,7 +42,7 @@ ADMIN_PASSWORD=<local-only>
 **Cómo obtener valores:**
 
 1. Tras primera migración + semilla (`app.seed.enabled=true`, BD vacía), los **correos** coinciden con `DemoDataLoader.java`.
-2. Las **contraseñas** de semilla académica están definidas en ese componente para el entorno de práctica del equipo; cópielas a `.demo-credentials.local` en su máquina o use las que le entregue el tutor — **no** las pegue en informes ni en `evidence/`.
+2. Las **contraseñas** se leen de `APP_SEED_ADMIN_PASSWORD`, `APP_SEED_VENDOR_A_PASSWORD` y `APP_SEED_VENDOR_B_PASSWORD` (ver `.env.example`). Defínalas en `.env` local y cópielas a `.demo-credentials.local` para UAT — **no** las pegue en informes ni en `evidence/`.
 3. Para Playwright integral: exporte además `E2E_API_READY=true` y `E2E_VENDEDOR_PASSWORD` (misma política: solo entorno local).
 
 ## 4. Arranque ordenado
